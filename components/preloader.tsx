@@ -57,8 +57,8 @@ export function Preloader() {
             alt="Yussef Dev Studio"
             fill
             className={cn(
-              "object-contain z-10 transition-all duration-1000",
-              isLoading ? "animate-pulse scale-110" : "scale-100"
+              "object-contain z-10 transition-all duration-1000 ease-in-out rounded-full",
+              isLoading ? "animate-pulse scale-110" : "scale-100 "
             )}
           />
         </div>
