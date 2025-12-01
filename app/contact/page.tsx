@@ -220,7 +220,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <h3 className="font-semibold text-lg">رقم الهاتف</h3>
-                      <p className="text-muted-foreground mt-1 " dir="ltr">+966 565265233</p>
+                      <p className="text-muted-foreground mt-1 " dir="ltr">+20 1009403454</p>
                     </div>
                   </div>
 

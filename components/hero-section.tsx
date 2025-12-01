@@ -78,7 +78,7 @@ export function HeroSection() {
               </div>
               <div>
                 <h3 className="font-bold text-foreground">اتــصــل بــنــا</h3>
-                <p className="text-muted-foreground text-sm" dir="ltr">+966 565265233</p>
+                <p className="text-muted-foreground text-sm" dir="ltr">+20 1009403454</p>
               </div>
             </div>
           </div>
@@ -89,7 +89,7 @@ export function HeroSection() {
               </div>
               <div>
                 <h3 className="font-bold text-foreground">البــريــد الإلــكــتــرونــي</h3>
-                <p className="text-muted-foreground text-sm">info@Yussef Dev Studio.net</p>
+                <p className="text-muted-foreground text-sm">yussef.ali.it@gmail.com</p>
               </div>
             </div>
           </div>

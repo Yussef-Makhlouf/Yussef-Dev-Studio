@@ -105,7 +105,7 @@ export function Footer() {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">اتصل بنا</p>
-                  <p className="text-foreground" dir="ltr">+966 565265233</p>
+                  <p className="text-foreground" dir="ltr">+20 1009403454</p>
                 </div>
               </li>
               <li className="flex items-start">
@@ -114,7 +114,7 @@ export function Footer() {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">البريد الإلكتروني</p>
-                  <p className="text-foreground">info@Yussef Dev Studio.net</p>
+                  <p className="text-foreground">yussef.ali.it@gmail.com</p>
                 </div>
               </li>
               <li className="flex items-start">
