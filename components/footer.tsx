@@ -81,10 +81,10 @@ export function Footer() {
             <h3 className="text-lg font-bold mb-6 text-foreground relative after:content-[''] after:absolute after:bottom-[-10px] after:left-0 after:w-12 after:h-1 after:bg-[#E86302]">خــدمــاتــنــا</h3>
             <ul className="space-y-3">
               {[
-                { href: "/services/1", label: "تصميم وتطوير المواقع وتطبيقات الويب" },
-                { href: "/services/2", label: "تحسين محركات البحث (SEO)" },
-                { href: "/services/3", label: "حلول الاستضافة والنطاقات" },
-                { href: "/services/4", label: "إعادة تطوير المواقع والمتاجر" },
+                { href: "/services/web-development", label: "تصميم وتطوير المواقع وتطبيقات الويب" },
+                { href: "/services/seo", label: "تحسين محركات البحث (SEO)" },
+                { href: "/services/hosting-solutions", label: "حلول الاستضافة والنطاقات" },
+                { href: "/services/ecommerce", label: "إعادة تطوير المواقع والمتاجر" },
               ].map((service) => (
                 <li key={service.href}>
                   <Link href={service.href} className="text-muted-foreground hover:text-[#E86302] transition-colors duration-300 flex items-center group">
