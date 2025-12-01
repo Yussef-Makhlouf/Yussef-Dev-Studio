@@ -118,7 +118,7 @@ export function PortfolioGrid({ categoryFilter = "all", searchQuery = "" }: Port
                     
                     <Link
                       href={`/portfolio/${project.id}`}
-                      className="text-white group-hover:text-[#186af2] text-sm font-medium inline-flex items-center gap-1"
+                      className="text-white group-hover:text-[#E86302] text-sm font-medium inline-flex items-center gap-1"
                     >
                       عــرض المــشــروع
                       <ExternalLink className="h-3 w-3" />
@@ -129,12 +129,12 @@ export function PortfolioGrid({ categoryFilter = "all", searchQuery = "" }: Port
               
               <div className="p-4 flex-grow flex flex-col">
                 <div className="mb-2">
-                  <span className="text-xs font-medium rounded-full bg-[#186af2]/10 text-[#186af2] px-3 py-1">
+                  <span className="text-xs font-medium rounded-full bg-[#E86302]/10 text-[#E86302] px-3 py-1">
                     {project.category}
                   </span>
                 </div>
                 
-                <Link href={`/portfolio/${project.id}`} className="block group-hover:text-[#186af2] transition-colors">
+                <Link href={`/portfolio/${project.id}`} className="block group-hover:text-[#E86302] transition-colors">
                   <h3 className="font-bold text-lg mb-2">{project.title}</h3>
                 </Link>
                 
@@ -159,7 +159,7 @@ export function PortfolioGrid({ categoryFilter = "all", searchQuery = "" }: Port
               
               {/* Progress indicator on hover */}
               <motion.div
-                className="h-1 bg-[#186af2] w-0"
+                className="h-1 bg-[#E86302] w-0"
                 animate={{ width: hoveredProject === project.id ? "100%" : "0%" }}
                 transition={{ duration: 0.3 }}
                 onHoverStart={() => setHoveredProject(project.id)}

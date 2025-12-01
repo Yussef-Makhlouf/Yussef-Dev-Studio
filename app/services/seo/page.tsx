@@ -74,8 +74,8 @@ const videoServices: Service[] = [
     title: "فيديوهات المنتجات",
     description: "عرض منتجاتك بطريقة احترافية تبرز مميزاتها وفوائدها",
     icon: Play,
-    color: "text-[#186af2]",
-    bgColor: "bg-[#186af2]/10",
+    color: "text-[#E86302]",
+    bgColor: "bg-[#E86302]/10",
     features: [
       "تصوير المنتج من زوايا متعددة",
       "إظهار المميزات والتفاصيل",
@@ -552,8 +552,8 @@ export default function VideoProductionPage() {
             </div>
             
             <div className="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md border border-gray-100 dark:border-gray-700">
-              <div className="bg-[#186af2]/10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 border border-[#186af2]/20">
-                <span className="text-xl font-bold text-[#186af2]">3</span>
+              <div className="bg-[#E86302]/10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 border border-[#E86302]/20">
+                <span className="text-xl font-bold text-[#E86302]">3</span>
               </div>
               <h3 className="text-xl font-bold mb-3">المــونــتــاج والتــحــريــر</h3>
               <p className="text-gray-600 dark:text-gray-300">

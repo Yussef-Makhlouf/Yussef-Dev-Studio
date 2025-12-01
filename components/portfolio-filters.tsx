@@ -52,14 +52,14 @@ export function PortfolioFilters({ onFilterChange }: PortfolioFiltersProps) {
           <Button
             key={category.id}
             variant={activeCategory === category.id ? "default" : "outline"}
-            className={`relative ${activeCategory === category.id ? "bg-[#186af2] hover:bg-[#186af2]/90" : ""}`}
+            className={`relative ${activeCategory === category.id ? "bg-[#E86302] hover:bg-[#E86302]/90" : ""}`}
             onClick={() => handleCategoryChange(category.id)}
           >
             {category.name}
             {activeCategory === category.id && (
               <motion.div
                 layoutId="activeCategory"
-                className="absolute inset-0 bg-[#186af2] rounded-md -z-10"
+                className="absolute inset-0 bg-[#E86302] rounded-md -z-10"
                 transition={{ type: "spring", duration: 0.6 }}
               />
             )}

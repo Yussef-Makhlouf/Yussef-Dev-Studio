@@ -54,12 +54,12 @@ const config = {
           foreground: "hsl(var(--popover-foreground))",
         },
 
-        // Brand Colors
-        "brand-blue": "#186af2",
-        "brand-red": "#ea4235",
-        "brand-yellow": "#fabc05",
-        "brand-green": "#34a853",
-        "brand-dark": "#111111",
+        // Brand Colors - Yussef Dev Studio
+        "brand-primary": "#E86302",
+        "brand-orange": "#E86302",
+        "brand-dark": "#232A2E",
+        "brand-soft-gray": "#F5F5F5",
+        "brand-white": "#FFFFFF",
       },
       borderRadius: {
         lg: "var(--radius)",

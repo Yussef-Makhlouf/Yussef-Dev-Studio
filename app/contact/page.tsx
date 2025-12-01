@@ -19,8 +19,8 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 const formSchema = z.object({
   name: z.string().min(2, { message: "الاسم يجب أن يكون أكثر من حرفين" }),
   email: z.string().email({ message: "يرجى إدخال بريد إلكتروني صحيح" }),
-  phone: z.string().regex(/^(\+?966|0)?5\d{8}$/, { 
-    message: "يرجى إدخال رقم هاتف سعودي صحيح" 
+  phone: z.string().regex(/^(\+?966|0)?5\d{8}$/, {
+    message: "يرجى إدخال رقم هاتف سعودي صحيح"
   }),
   service: z.string({
     required_error: "يرجى اختيار نوع الخدمة",
@@ -59,14 +59,14 @@ export default function ContactPage() {
   // Form submission handler
   function onSubmit(values: z.infer<typeof formSchema>) {
     setIsSubmitting(true)
-    
+
     // Simulate form submission
     setTimeout(() => {
       console.log(values)
       setIsSubmitting(false)
       setIsSuccess(true)
       form.reset()
-      
+
       // Reset success message after 5 seconds
       setTimeout(() => setIsSuccess(false), 5000)
     }, 1500)
@@ -77,7 +77,7 @@ export default function ContactPage() {
       <Navbar />
       <main className="pt-20">
         <div className="container mx-auto px-4 py-16">
-          <motion.h1 
+          <motion.h1
             className="text-4xl md:text-5xl font-bold text-center mb-12"
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -88,20 +88,20 @@ export default function ContactPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Contact Form Section */}
-            <motion.div 
+            <motion.div
               className="bg-card rounded-2xl shadow-lg p-6 md:p-8"
               initial={{ opacity: 0, x: -50 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
             >
               <h2 className="text-2xl font-bold mb-6">أرسل لنا رسالة</h2>
-              
+
               {isSuccess ? (
                 <div className="bg-green-50 border border-green-200 text-green-700 rounded-lg p-4 mb-6">
                   تم إرسال رسالتك بنجاح! سنتواصل معك قريباً.
                 </div>
               ) : null}
-              
+
               <Form {...form}>
                 <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
                   <FormField
@@ -117,7 +117,7 @@ export default function ContactPage() {
                       </FormItem>
                     )}
                   />
-                  
+
                   <FormField
                     control={form.control}
                     name="email"
@@ -131,7 +131,7 @@ export default function ContactPage() {
                       </FormItem>
                     )}
                   />
-                  
+
                   <FormField
                     control={form.control}
                     name="phone"
@@ -145,7 +145,7 @@ export default function ContactPage() {
                       </FormItem>
                     )}
                   />
-                  
+
                   <FormField
                     control={form.control}
                     name="service"
@@ -170,7 +170,7 @@ export default function ContactPage() {
                       </FormItem>
                     )}
                   />
-                  
+
                   <FormField
                     control={form.control}
                     name="message"
@@ -178,20 +178,20 @@ export default function ContactPage() {
                       <FormItem>
                         <FormLabel>الرسالة</FormLabel>
                         <FormControl>
-                          <Textarea 
-                            placeholder="اكتب رسالتك هنا..." 
-                            className="min-h-[120px]" 
-                            {...field} 
+                          <Textarea
+                            placeholder="اكتب رسالتك هنا..."
+                            className="min-h-[120px]"
+                            {...field}
                           />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
                     )}
                   />
-                  
-                  <Button 
-                    type="submit" 
-                    className="w-full" 
+
+                  <Button
+                    type="submit"
+                    className="w-full"
                     disabled={isSubmitting}
                   >
                     {isSubmitting ? "جاري الإرسال..." : "إرسال"}
@@ -199,18 +199,18 @@ export default function ContactPage() {
                 </form>
               </Form>
             </motion.div>
-            
+
             {/* Contact Info & Social Media Section */}
             <div className="space-y-8">
               {/* Contact Info Card */}
-              <motion.div 
+              <motion.div
                 className="bg-card rounded-2xl shadow-lg p-6 md:p-8"
                 initial={{ opacity: 0, x: 50 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.5, delay: 0.3 }}
               >
                 <h2 className="text-2xl font-bold mb-6">معلومات الاتصال</h2>
-                
+
                 <div className="space-y-4">
                   <div className="flex items-start gap-4">
                     <div className="bg-primary/10 p-3 rounded-full">
@@ -223,7 +223,7 @@ export default function ContactPage() {
                       <p className="text-muted-foreground mt-1 " dir="ltr">+966 565265233</p>
                     </div>
                   </div>
-                  
+
                   <div className="flex items-start gap-4">
                     <div className="bg-primary/10 p-3 rounded-full">
                       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-primary">
@@ -233,10 +233,10 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <h3 className="font-semibold text-lg">البريد الإلكتروني</h3>
-                      <p className="text-muted-foreground mt-1">info@fashni.com</p>
+                      <p className="text-muted-foreground mt-1">info@Yussef Dev Studio.com</p>
                     </div>
                   </div>
-                  
+
                   <div className="flex items-start gap-4">
                     <div className="bg-primary/10 p-3 rounded-full">
                       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-primary">
@@ -247,25 +247,25 @@ export default function ContactPage() {
                     <div>
                       <h3 className="font-semibold text-lg">العنوان</h3>
                       <p className="text-muted-foreground mt-1">نــغــطــي جــمــيــع أنــحــاء الــوطــن الــعــربــي</p>
-                      </div>
+                    </div>
                   </div>
                 </div>
               </motion.div>
-              
+
               {/* Social Media Card */}
-              <motion.div 
+              <motion.div
                 className="bg-card rounded-2xl shadow-lg p-6 md:p-8"
                 initial={{ opacity: 0, x: 50 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.5, delay: 0.4 }}
               >
                 <h2 className="text-2xl font-bold mb-6">تابعنا على منصات التواصل</h2>
-                
+
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
                   {/* Instagram */}
-                  <Link 
-                    href="https://instagram.com" 
-                    target="_blank" 
+                  <Link
+                    href="https://instagram.com"
+                    target="_blank"
                     className="flex flex-col items-center p-4 rounded-xl bg-gradient-to-br from-purple-500 to-pink-500 text-white hover:opacity-90 transition-opacity"
                   >
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -275,11 +275,11 @@ export default function ContactPage() {
                     </svg>
                     <span className="mt-2 text-sm">Instagram</span>
                   </Link>
-                  
+
                   {/* Twitter */}
-                  <Link 
-                    href="https://twitter.com" 
-                    target="_blank" 
+                  <Link
+                    href="https://twitter.com"
+                    target="_blank"
                     className="flex flex-col items-center p-4 rounded-xl bg-[#1DA1F2] text-white hover:opacity-90 transition-opacity"
                   >
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -287,11 +287,11 @@ export default function ContactPage() {
                     </svg>
                     <span className="mt-2 text-sm">Twitter</span>
                   </Link>
-                  
+
                   {/* LinkedIn */}
-                  <Link 
-                    href="https://linkedin.com" 
-                    target="_blank" 
+                  <Link
+                    href="https://linkedin.com"
+                    target="_blank"
                     className="flex flex-col items-center p-4 rounded-xl bg-[#0A66C2] text-white hover:opacity-90 transition-opacity"
                   >
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -301,11 +301,11 @@ export default function ContactPage() {
                     </svg>
                     <span className="mt-2 text-sm">LinkedIn</span>
                   </Link>
-                  
+
                   {/* Facebook */}
-                  <Link 
-                    href="https://facebook.com" 
-                    target="_blank" 
+                  <Link
+                    href="https://facebook.com"
+                    target="_blank"
                     className="flex flex-col items-center p-4 rounded-xl bg-[#1877F2] text-white hover:opacity-90 transition-opacity"
                   >
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -313,11 +313,11 @@ export default function ContactPage() {
                     </svg>
                     <span className="mt-2 text-sm">Facebook</span>
                   </Link>
-                  
+
                   {/* YouTube */}
-                  <Link 
-                    href="https://youtube.com" 
-                    target="_blank" 
+                  <Link
+                    href="https://youtube.com"
+                    target="_blank"
                     className="flex flex-col items-center p-4 rounded-xl bg-[#FF0000] text-white hover:opacity-90 transition-opacity"
                   >
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -326,11 +326,11 @@ export default function ContactPage() {
                     </svg>
                     <span className="mt-2 text-sm">YouTube</span>
                   </Link>
-                  
+
                   {/* Behance */}
-                  <Link 
-                    href="https://behance.net" 
-                    target="_blank" 
+                  <Link
+                    href="https://behance.net"
+                    target="_blank"
                     className="flex flex-col items-center p-4 rounded-xl bg-[#1769FF] text-white hover:opacity-90 transition-opacity"
                   >
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
@@ -344,7 +344,7 @@ export default function ContactPage() {
           </div>
 
           {/* Map Section */}
-          <motion.div 
+          <motion.div
             className="mt-12 rounded-2xl overflow-hidden shadow-lg h-[400px] relative"
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}

@@ -45,8 +45,8 @@ const webDevServices: Service[] = [
     title: "تطوير مواقع الويب",
     description: "تصميم وتطوير مواقع ويب متجاوبة وعصرية تعمل على جميع الأجهزة",
     icon: Globe,
-    color: "text-[#186af2]",
-    bgColor: "bg-[#186af2]/10",
+    color: "text-[#E86302]",
+    bgColor: "bg-[#E86302]/10",
     features: [
       "تصميم واجهات مستخدم جذابة",
       "توافق مع جميع أحجام الشاشات",
@@ -105,8 +105,8 @@ const webDevServices: Service[] = [
     title: "قواعد البيانات والتخزين",
     description: "تصميم وإدارة قواعد بيانات فعالة وقابلة للتوسع",
     icon: Database,
-    color: "text-[#186af2]",
-    bgColor: "bg-[#186af2]/10",
+    color: "text-[#E86302]",
+    bgColor: "bg-[#E86302]/10",
     features: [
       "تصميم هيكل قواعد البيانات",
       "تحسين أداء قواعد البيانات",
@@ -396,7 +396,7 @@ function PortfolioGallery() {
     <section className="py-16">
       <div className="container px-4 mx-auto">
         <div className="max-w-3xl mx-auto text-center mb-12">
-          <h2 className="text-3xl font-bold mb-4 text-foreground">معــرض <span className="text-[#186af2]">أعــمــالــنــا</span></h2>
+          <h2 className="text-3xl font-bold mb-4 text-foreground">معــرض <span className="text-[#E86302]">أعــمــالــنــا</span></h2>
           <p className="text-muted-foreground">
             نــمــاذج مــن أحــدث مــشــاريــعــنــا فــي مــجــال تــطــويــر المــواقــع والتــطــبــيــقــات البــرمــجــيــة
           </p>
@@ -417,7 +417,7 @@ function PortfolioGallery() {
               className={`p-2 rounded-md flex items-center justify-center ${
                 currentPage === 1 
                   ? 'text-gray-400 cursor-not-allowed' 
-                  : 'text-[#186af2] hover:bg-[#186af2]/10'
+                  : 'text-[#E86302] hover:bg-[#E86302]/10'
               }`}
               aria-label="Previous page"
             >
@@ -430,8 +430,8 @@ function PortfolioGallery() {
                 onClick={() => paginate(number)}
                 className={`w-10 h-10 rounded-md flex items-center justify-center ${
                   currentPage === number
-                    ? 'bg-[#186af2] text-white'
-                    : 'text-gray-700 dark:text-gray-300 hover:bg-[#186af2]/10'
+                    ? 'bg-[#E86302] text-white'
+                    : 'text-gray-700 dark:text-gray-300 hover:bg-[#E86302]/10'
                 }`}
               >
                 {number}
@@ -444,7 +444,7 @@ function PortfolioGallery() {
               className={`p-2 rounded-md flex items-center justify-center ${
                 currentPage === totalPages 
                   ? 'text-gray-400 cursor-not-allowed' 
-                  : 'text-[#186af2] hover:bg-[#186af2]/10'
+                  : 'text-[#E86302] hover:bg-[#E86302]/10'
               }`}
               aria-label="Next page"
             >
@@ -465,27 +465,27 @@ export default function WebDevelopmentPage() {
       {/* Hero Section */}
       <section className="relative pt-24 pb-16 md:pt-32 md:pb-24 overflow-hidden">
         {/* Glowing elements */}
-        <div className="absolute top-20 left-10 w-80 h-80 rounded-full bg-[#186af2]/20 blur-3xl opacity-30"></div>
+        <div className="absolute top-20 left-10 w-80 h-80 rounded-full bg-[#E86302]/20 blur-3xl opacity-30"></div>
         <div className="absolute bottom-40 right-20 w-96 h-96 rounded-full bg-[#ea4235]/20 blur-3xl opacity-30"></div>
         
         <div className="container px-4 mx-auto relative z-10">
           <div className="max-w-3xl mx-auto text-center">
-            <div className="inline-block bg-[#186af2] text-white rounded-full px-6 py-2 mb-6 shadow-md hover:shadow-lg transition-all">
+            <div className="inline-block bg-[#E86302] text-white rounded-full px-6 py-2 mb-6 shadow-md hover:shadow-lg transition-all">
               <span className="font-medium">خــدمــات البــرمــجــة</span>
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight text-foreground">
-              تــطــويــر <span className="text-[#186af2] pulse-glow">المــواقــع</span> 
+              تــطــويــر <span className="text-[#E86302] pulse-glow">المــواقــع</span> 
               <br className="hidden md:block" />والتــطــبــيــقــات البــرمــجــيــة
             </h1>
             <p className="text-muted-foreground text-lg mb-8 max-w-2xl mx-auto">
               نــقــدم حــلــول بــرمــجــيــة مــتــكــامــلــة لــتــطــويــر المــواقــع الإلــكــتــرونــيــة والتــطــبــيــقــات بــأحــدث التــقــنــيــات وأعــلــى مــعــايــيــر الــجــودة
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
-              <Button size="lg" className="bg-[#186af2] hover:bg-[#186af2]/90">
+              <Button size="lg" className="bg-[#E86302] hover:bg-[#E86302]/90">
                 طلب عرض سعر
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
-              <Button size="lg" variant="outline" className="border-[#186af2] text-[#186af2] hover:bg-[#186af2]/10">
+              <Button size="lg" variant="outline" className="border-[#E86302] text-[#E86302] hover:bg-[#E86302]/10">
                 تصفح أعمالنا
                 <ExternalLink className="ml-2 h-4 w-4" />
               </Button>
@@ -498,7 +498,7 @@ export default function WebDevelopmentPage() {
       <section className="py-16">
         <div className="container px-4 mx-auto">
           <div className="max-w-3xl mx-auto text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4 text-foreground">خــدمــات <span className="text-[#186af2]">البــرمــجــة</span> المــتــمــيــزة</h2>
+            <h2 className="text-3xl font-bold mb-4 text-foreground">خــدمــات <span className="text-[#E86302]">البــرمــجــة</span> المــتــمــيــزة</h2>
             <p className="text-muted-foreground">
               نــقــدم بــاقــة مــتــنــوعــة مــن الخــدمــات البــرمــجــيــة الاحــتــرافــيــة الــتــي تــلــبــي احــتــيــاجــات عــمــلائــنــا
             </p>
@@ -522,7 +522,7 @@ export default function WebDevelopmentPage() {
       <section className="py-16 bg-muted/30">
         <div className="container px-4 mx-auto">
           <div className="max-w-3xl mx-auto text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4 text-foreground">مــراحــل <span className="text-[#186af2]">التــطــويــر</span></h2>
+            <h2 className="text-3xl font-bold mb-4 text-foreground">مــراحــل <span className="text-[#E86302]">التــطــويــر</span></h2>
             <p className="text-muted-foreground">
               نــتــبــع مــنــهــجــيــة احــتــرافــيــة فــي تــنــفــيــذ مــشــاريــع تــطــويــر المــواقــع والتــطــبــيــقــات
             </p>
@@ -530,8 +530,8 @@ export default function WebDevelopmentPage() {
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md border border-gray-100 dark:border-gray-700">
-              <div className="bg-[#186af2]/10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 border border-[#186af2]/20">
-                <span className="text-xl font-bold text-[#186af2]">1</span>
+              <div className="bg-[#E86302]/10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 border border-[#E86302]/20">
+                <span className="text-xl font-bold text-[#E86302]">1</span>
               </div>
               <h3 className="text-xl font-bold mb-3">تــحــلــيــل المــتــطــلــبــات</h3>
               <p className="text-gray-600 dark:text-gray-300">

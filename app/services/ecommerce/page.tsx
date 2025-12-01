@@ -44,8 +44,8 @@ const marketingServices: Service[] = [
     title: "إدارة وسائل التواصل الاجتماعي",
     description: "إدارة احترافية لحسابات التواصل الاجتماعي وإنشاء محتوى جذاب",
     icon: Share2,
-    color: "text-[#186af2]",
-    bgColor: "bg-[#186af2]/10",
+    color: "text-[#E86302]",
+    bgColor: "bg-[#E86302]/10",
     features: [
       "خطة محتوى شهرية متكاملة",
       "تصميم منشورات جذابة",
@@ -104,8 +104,8 @@ const marketingServices: Service[] = [
     title: "استراتيجيات التسويق الرقمي",
     description: "وضع استراتيجيات تسويقية متكاملة لتحقيق أهدافك التجارية",
     icon: BarChart,
-    color: "text-[#186af2]",
-    bgColor: "bg-[#186af2]/10",
+    color: "text-[#E86302]",
+    bgColor: "bg-[#E86302]/10",
     features: [
       "تحليل السوق والمنافسين",
       "تحديد الجمهور المستهدف",
@@ -504,7 +504,7 @@ export default function DigitalMarketingPage() {
       <section className="relative pt-24 pb-16 md:pt-32 md:pb-24 overflow-hidden">
         {/* Glowing elements */}
         <div className="absolute top-20 left-10 w-80 h-80 rounded-full bg-[#34a853]/20 blur-3xl opacity-30"></div>
-        <div className="absolute bottom-40 right-20 w-96 h-96 rounded-full bg-[#186af2]/20 blur-3xl opacity-30"></div>
+        <div className="absolute bottom-40 right-20 w-96 h-96 rounded-full bg-[#E86302]/20 blur-3xl opacity-30"></div>
         
         <div className="container px-4 mx-auto relative z-10">
           <div className="max-w-3xl mx-auto text-center">
@@ -581,8 +581,8 @@ export default function DigitalMarketingPage() {
             </div>
             
             <div className="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md border border-gray-100 dark:border-gray-700">
-              <div className="bg-[#186af2]/10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 border border-[#186af2]/20">
-                <span className="text-xl font-bold text-[#186af2]">2</span>
+              <div className="bg-[#E86302]/10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 border border-[#E86302]/20">
+                <span className="text-xl font-bold text-[#E86302]">2</span>
               </div>
               <h3 className="text-xl font-bold mb-3">وضــع الاســتــراتــيــجــيــة</h3>
               <p className="text-gray-600 dark:text-gray-300">

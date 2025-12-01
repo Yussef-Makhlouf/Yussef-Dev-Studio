@@ -18,10 +18,10 @@ export default function Home() {
         <ServicesSection />
         <WhyChooseUs />
         <TestimonialsSection />
-        <CtaBanner 
-          title="هــل أنــت جــاهــز لــبــدء مــشــروعــك الــقــادم؟" 
-          description="تــواصــل مــعــنــا الــيــوم لــمــنــاقــشــة كــيــف يــمــكــنــنــا مــســاعــدتــك فــي تــحــقــيــق أهــدافــك الــتــســويــقــيــة"
-          buttonText="احــصــل عــلــى اســتــشــارة مــجــانــيــة"
+        <CtaBanner
+          title="جاهز لبدء مشروعك القادم؟"
+          description="تواصل معنا اليوم لمناقشة كيف يمكننا مساعدتك في تحقيق أهدافك"
+          buttonText="احصل على استشارة مجانية"
           buttonLink="/contact"
           variant="blue"
         />

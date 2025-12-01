@@ -11,7 +11,7 @@ const testimonials = [
     name: "أحــمــد مــحــمــد",
     position: "المــديــر التــنــفــيــذي، شــركــة التــقــنــيــة المــتــطــورة",
     content:
-      "تــعــامــلــنــا مــع شــركــة الــفــشــنــي كــان تــجــربــة رائــعــة. قــدمــوا لــنــا حــلــولاً إبــداعــيــة ســاهــمــت فــي تــعــزيــز حــضــورنــا الــرقــمــي وزيــادة مــبــيــعــاتــنــا بــشــكــل مــلــحــوظ.",
+      "تــعــامــلــنــا مــع شــركــة Yussef Dev Studio كــان تــجــربــة رائــعــة. قــدمــوا لــنــا حــلــولاً إبــداعــيــة ســاهــمــت فــي تــعــزيــز حــضــورنــا الــرقــمــي وزيــادة مــبــيــعــاتــنــا بــشــكــل مــلــحــوظ.",
     image: "/placeholder.svg?height=80&width=80&text=أحمد",
   },
   {
@@ -27,7 +27,7 @@ const testimonials = [
     name: "خــالــد الــعــمــري",
     position: "مــؤســس، مــتــجــر الأنــاقــة",
     content:
-      "المــوقــع الإلــكــتــرونــي الــذي صــمــمــتــه شــركــة الــفــشــنــي كــان نــقــطــة تــحــول فــي أعــمــالــنــا. تــصــمــيــم عــصــري وســهــل الاســتــخــدام مــع أداء مــمــتــاز فــي مــحــركــات البــحــث.",
+      "المــوقــع الإلــكــتــرونــي الــذي صــمــمــتــه شــركــة Yussef Dev Studio كــان نــقــطــة تــحــول فــي أعــمــالــنــا. تــصــمــيــم عــصــري وســهــل الاســتــخــدام مــع أداء مــمــتــاز فــي مــحــركــات البــحــث.",
     image: "/placeholder.svg?height=80&width=80&text=خالد",
   },
 ]
@@ -58,7 +58,7 @@ export function TestimonialsCarousel() {
 
   return (
     <div className="relative max-w-4xl mx-auto">
-      <div className="absolute top-0 right-0 -mt-8 -mr-4 text-[#186af2]/20 dark:text-[#186af2]/10">
+      <div className="absolute top-0 right-0 -mt-8 -mr-4 text-[#E86302]/20 dark:text-[#E86302]/10">
         <Quote size={80} />
       </div>
 
@@ -78,7 +78,7 @@ export function TestimonialsCarousel() {
                 alt={testimonials[current].name}
                 width={80}
                 height={80}
-                className="rounded-full border-4 border-[#186af2]/20"
+                className="rounded-full border-4 border-[#E86302]/20"
               />
             </div>
 
@@ -111,9 +111,8 @@ export function TestimonialsCarousel() {
                 setAutoplay(false)
                 setCurrent(index)
               }}
-              className={`w-2 h-2 rounded-full transition-all duration-300 ${
-                index === current ? "bg-[#186af2] w-6" : "bg-gray-300 dark:bg-gray-600"
-              }`}
+              className={`w-2 h-2 rounded-full transition-all duration-300 ${index === current ? "bg-[#E86302] w-6" : "bg-gray-300 dark:bg-gray-600"
+                }`}
               aria-label={`انتقل إلى الشهادة ${index + 1}`}
             />
           ))}

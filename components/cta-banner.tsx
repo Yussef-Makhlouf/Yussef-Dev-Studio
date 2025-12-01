@@ -13,7 +13,7 @@ interface CtaBannerProps {
 
 export function CtaBanner({ title, description, buttonText, buttonLink, variant = "blue" }: CtaBannerProps) {
   const bgClasses = {
-    blue: "from-[#186af2]/95 via-[#186af2]/90 to-[#186af2]/80 dark:from-[#186af2]/95 dark:via-[#186af2]/90 dark:to-[#186af2]/80",
+    blue: "from-[#E86302]/95 via-[#E86302]/90 to-[#E86302]/80 dark:from-[#E86302]/95 dark:via-[#E86302]/90 dark:to-[#E86302]/80",
     red: "from-[#ea4235]/95 via-[#ea4235]/90 to-[#ea4235]/80 dark:from-[#ea4235]/95 dark:via-[#ea4235]/90 dark:to-[#ea4235]/80",
     yellow: "from-[#fabc05]/95 via-[#fabc05]/90 to-[#fabc05]/80 dark:from-[#fabc05]/95 dark:via-[#fabc05]/90 dark:to-[#fabc05]/80",
     green: "from-[#34a853]/95 via-[#34a853]/90 to-[#34a853]/80 dark:from-[#34a853]/95 dark:via-[#34a853]/90 dark:to-[#34a853]/80",
@@ -37,7 +37,7 @@ export function CtaBanner({ title, description, buttonText, buttonLink, variant 
   }
 
   const buttonClasses = {
-    blue: "bg-white text-[#186af2] hover:bg-blue-50 dark:bg-[#186af2] dark:text-white dark:hover:bg-[#186af2]/90 font-medium",
+    blue: "bg-white text-[#E86302] hover:bg-blue-50 dark:bg-[#E86302] dark:text-white dark:hover:bg-[#E86302]/90 font-medium",
     red: "bg-white text-[#ea4235] hover:bg-red-50 dark:bg-[#ea4235] dark:text-white dark:hover:bg-[#ea4235]/90 font-medium",
     yellow: "bg-white text-[#fabc05] hover:bg-yellow-50 dark:bg-[#fabc05] dark:text-white dark:hover:bg-[#fabc05]/90 font-medium",
     green: "bg-white text-[#34a853] hover:bg-green-50 dark:bg-[#34a853] dark:text-white dark:hover:bg-[#34a853]/90 font-medium",

@@ -5,14 +5,14 @@ import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { motion, AnimatePresence } from "framer-motion"
-import { 
-  Globe, 
-  Megaphone, 
-  BarChart, 
-  Search, 
-  PenTool, 
-  Smartphone, 
-  Video, 
+import {
+  Globe,
+  Megaphone,
+  BarChart,
+  Search,
+  PenTool,
+  Smartphone,
+  Video,
   Mail,
   ArrowRight,
   CheckCircle,
@@ -87,7 +87,7 @@ function TechDecorativeElements() {
   return (
     <div className="absolute inset-0 w-full h-full overflow-hidden pointer-events-none">
       {/* Code brackets */}
-      <motion.div 
+      <motion.div
         className="absolute top-[15%] left-[5%] text-blue-500/20 dark:text-blue-400/10 text-7xl font-mono"
         initial={{ opacity: 0, x: -50 }}
         animate={{ opacity: 1, x: 0 }}
@@ -95,8 +95,8 @@ function TechDecorativeElements() {
       >
         {"</>"}
       </motion.div>
-      
-      <motion.div 
+
+      <motion.div
         className="absolute bottom-[20%] right-[8%] text-purple-500/20 dark:text-purple-400/10 text-7xl font-mono"
         initial={{ opacity: 0, x: 50 }}
         animate={{ opacity: 1, x: 0 }}
@@ -104,9 +104,9 @@ function TechDecorativeElements() {
       >
         {"{}"}
       </motion.div>
-      
+
       {/* Floating tech icons */}
-      <motion.div 
+      <motion.div
         className="absolute top-[30%] right-[15%]"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 0.2, y: 0 }}
@@ -114,8 +114,8 @@ function TechDecorativeElements() {
       >
         <Database className="h-16 w-16 text-green-500/30 dark:text-green-400/20" />
       </motion.div>
-      
-      <motion.div 
+
+      <motion.div
         className="absolute bottom-[35%] left-[12%]"
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 0.2, y: 0 }}
@@ -123,8 +123,8 @@ function TechDecorativeElements() {
       >
         <Server className="h-14 w-14 text-amber-500/30 dark:text-amber-400/20" />
       </motion.div>
-      
-      <motion.div 
+
+      <motion.div
         className="absolute top-[60%] left-[20%]"
         initial={{ opacity: 0 }}
         animate={{ opacity: 0.2 }}
@@ -132,12 +132,12 @@ function TechDecorativeElements() {
       >
         <Cpu className="h-12 w-12 text-red-500/30 dark:text-red-400/20" />
       </motion.div>
-      
+
       {/* Binary code effect */}
       <div className="absolute top-[10%] right-[10%] font-mono text-xs opacity-10 dark:opacity-5 text-blue-800 dark:text-blue-200">
         10101<br />01010<br />11001<br />00101
       </div>
-      
+
       <div className="absolute bottom-[15%] left-[15%] font-mono text-xs opacity-10 dark:opacity-5 text-purple-800 dark:text-purple-200">
         01100<br />10011<br />01010<br />11001
       </div>
@@ -148,7 +148,7 @@ function TechDecorativeElements() {
 // Stats Card Component
 function StatCard({ number, text }: { number: string; text: string }) {
   return (
-    <motion.div 
+    <motion.div
       className="bg-white/80 dark:bg-gray-900/80 backdrop-blur-lg rounded-xl p-4 text-center shadow-lg border border-gray-100 dark:border-gray-800"
       whileHover={{ y: -5 }}
       initial={{ opacity: 0, y: 20 }}
@@ -167,39 +167,39 @@ export default function ServicesPage() {
   return (
     <div className="min-h-screen flex flex-col">
       <Navbar />
-      
+
       {/* Hero Section */}
       <section className="relative pt-24 pb-16 md:pt-32 md:pb-24 overflow-hidden">
         {/* Glowing elements */}
-        <div className="absolute top-20 left-10 w-80 h-80 rounded-full bg-[#186af2]/20 blur-3xl opacity-30"></div>
+        <div className="absolute top-20 left-10 w-80 h-80 rounded-full bg-[#E86302]/20 blur-3xl opacity-30"></div>
         <div className="absolute bottom-40 right-20 w-96 h-96 rounded-full bg-[#ea4235]/20 blur-3xl opacity-30"></div>
-        
+
         <div className="container px-4 mx-auto relative z-10">
           <div className="max-w-3xl mx-auto text-center">
-            <div className="inline-block bg-[#186af2] text-white rounded-full px-6 py-2 mb-6 shadow-md hover:shadow-lg transition-all">
-              <span className="font-medium">خــدمــاتــنــا</span>
+            <div className="inline-block bg-[#E86302] text-white rounded-full px-6 py-2 mb-6 shadow-md hover:shadow-lg transition-all">
+              <span className="font-medium">خدماتنا</span>
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight text-foreground">
-              حــلــول <span className="text-[#186af2] pulse-glow">إبــداعــيــة</span> 
-              <br className="hidden md:block" />لــنــمــو أعــمــالــك
+              حلول <span className="text-[#E86302] pulse-glow">رقمية مبتكرة</span>
+              <br className="hidden md:block" />تبني مستقبل مشروعك
             </h1>
             <p className="text-muted-foreground text-lg mb-8 max-w-2xl mx-auto">
-              نــقــدم مــجــمــوعــة مــتــكــامــلــة مــن الخــدمــات الإبــداعــيــة والتــســويــقــيــة المــصــمــمــة خــصــيــصــاً لــمــســاعــدة عــلامــتــك التــجــاريــة عــلــى التــمــيــز والنــمــو
+              نحوّل أفكارك إلى منتجات رقمية ذات قيمة حقيقية، مع دعم فني متواصل وسرعة في التنفيذ والتواصل
             </p>
           </div>
         </div>
       </section>
-      
+
       {/* Services Section */}
       <section className="py-16">
         <div className="container px-4 mx-auto">
           <div className="max-w-3xl mx-auto text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4 text-foreground">خــدمــاتــنــا <span className="text-[#186af2]">المــتــمــيــزة</span></h2>
+            <h2 className="text-3xl font-bold mb-4 text-foreground">خدماتنا <span className="text-[#E86302]">الاحترافية</span></h2>
             <p className="text-muted-foreground">
-              نــقــدم بــاقــة مــتــنــوعــة مــن الخــدمــات الاحــتــرافــيــة الــتــي تــلــبــي احــتــيــاجــات عــمــلائــنــا فــي مــخــتــلــف المــجــالات
+              نقدّم حلول رقمية شاملة للمؤسسات والشركات الصغيرة والمتوسطة ووكالات التسويق والدعاية
             </p>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <Link href="/services/web-development" className="block">
               <motion.div
@@ -223,16 +223,16 @@ export default function ServicesPage() {
                 />
 
                 <div className="relative z-10">
-                  <div className={cn("w-12 h-12 rounded-lg flex items-center justify-center mb-4", "bg-[#186af2]/10")}>
-                    <Globe className={cn("h-6 w-6", "text-[#186af2]")} />
+                  <div className={cn("w-12 h-12 rounded-lg flex items-center justify-center mb-4", "bg-[#E86302]/10")}>
+                    <Globe className={cn("h-6 w-6", "text-[#E86302]")} />
                   </div>
 
-                  <h3 className="text-lg font-bold mb-2">تــطــويــر المــواقــع الإلــكــتــرونــيــة</h3>
-                  <p className="text-gray-600 dark:text-gray-300 text-sm">تــصــمــيــم وتــطــويــر مــواقــع إلــكــتــرونــيــة عــصــريــة وســريــعــة ومــتــجــاوبــة مــع جــمــيــع الأجــهــزة</p>
+                  <h3 className="text-lg font-bold mb-2">تصميم وتطوير المواقع الإلكترونية</h3>
+                  <p className="text-gray-600 dark:text-gray-300 text-sm">نصمم ونطور مواقع احترافية سريعة وآمنة بأحدث التقنيات، مع واجهات عصرية وتجربة استخدام محسّنة</p>
                 </div>
 
                 <motion.div
-                  className="absolute bottom-0 left-0 h-1 bg-gradient-to-r from-[#186af2] to-[#186af2]"
+                  className="absolute bottom-0 left-0 h-1 bg-gradient-to-r from-[#E86302] to-[#E86302]"
                   initial={{ width: "0%" }}
                   animate={{
                     width: activeService === 1 ? "100%" : "0%",
@@ -268,8 +268,8 @@ export default function ServicesPage() {
                     <Megaphone className={cn("h-6 w-6", "text-[#ea4235]")} />
                   </div>
 
-                  <h3 className="text-lg font-bold mb-2">التــســويــق الــرقــمــي</h3>
-                  <p className="text-gray-600 dark:text-gray-300 text-sm">اســتــراتــيــجــيــات تــســويــقــيــة مــتــكــامــلــة لــزيــادة الــوعــي بــعــلامــتــك التــجــاريــة وجــذب العــمــلاء المــحــتــمــلــيــن</p>
+                  <h3 className="text-lg font-bold mb-2">تحسين محركات البحث (SEO)</h3>
+                  <p className="text-gray-600 dark:text-gray-300 text-sm">حلول SEO شاملة لظهور موقعك في الصفحات الأولى، وزيادة الزيارات والعملاء المحتملين</p>
                 </div>
 
                 <motion.div
@@ -309,8 +309,8 @@ export default function ServicesPage() {
                     <BarChart className={cn("h-6 w-6", "text-[#fabc05]")} />
                   </div>
 
-                  <h3 className="text-lg font-bold mb-2">إدارة وســائــل التــواصــل الاجــتــمــاعــي</h3>
-                  <p className="text-gray-600 dark:text-gray-300 text-sm">إدارة احــتــرافــيــة لــحــســابــات التــواصــل الاجــتــمــاعــي وإنــشــاء مــحــتــوى جــذاب يــنــاســب جــمــهــورك المــســتــهــدف</p>
+                  <h3 className="text-lg font-bold mb-2">حلول الاستضافة والدومينات</h3>
+                  <p className="text-gray-600 dark:text-gray-300 text-sm">استضافة مستقرة وآمنة وسريعة مع إدارة كاملة للخوادم والدومينات وحماية البيانات</p>
                 </div>
 
                 <motion.div
@@ -350,8 +350,8 @@ export default function ServicesPage() {
                     <Search className={cn("h-6 w-6", "text-[#34a853]")} />
                   </div>
 
-                  <h3 className="text-lg font-bold mb-2">تــحــســيــن مــحــركــات البــحــث (SEO)</h3>
-                  <p className="text-gray-600 dark:text-gray-300 text-sm">تــحــســيــن ظــهــور مــوقــعــك فــي نــتــائــج البــحــث وزيــادة الــزيــارات العــضــويــة مــن الجــمــهــور المــســتــهــدف</p>
+                  <h3 className="text-lg font-bold mb-2">إعادة تطوير المواقع والمتاجر</h3>
+                  <p className="text-gray-600 dark:text-gray-300 text-sm">تحديث وتحسين المواقع القديمة لتصبح أسرع وأجمل وأكثر تناسقاً مع أحدث معايير الويب</p>
                 </div>
 
                 <motion.div
@@ -387,16 +387,16 @@ export default function ServicesPage() {
                 />
 
                 <div className="relative z-10">
-                  <div className={cn("w-12 h-12 rounded-lg flex items-center justify-center mb-4", "bg-[#186af2]/10")}>
-                    <PenTool className={cn("h-6 w-6", "text-[#186af2]")} />
+                  <div className={cn("w-12 h-12 rounded-lg flex items-center justify-center mb-4", "bg-[#E86302]/10")}>
+                    <PenTool className={cn("h-6 w-6", "text-[#E86302]")} />
                   </div>
 
-                  <h3 className="text-lg font-bold mb-2">الــهــويــة البــصــريــة</h3>
-                  <p className="text-gray-600 dark:text-gray-300 text-sm">تــصــمــيــم هــويــات بــصــريــة مــمــيــزة تــعــكــس قــيــم عــلامــتــك التــجــاريــة وتــســاعــدهــا عــلــى التــمــيــز فــي الســوق</p>
+                  <h3 className="text-lg font-bold mb-2">تطبيقات الويب المخصصة</h3>
+                  <p className="text-gray-600 dark:text-gray-300 text-sm">نطور تطبيقات ويب قوية وقابلة للتطوير تحل مشاكل عملك وتحقق أهدافك الرقمية</p>
                 </div>
 
                 <motion.div
-                  className="absolute bottom-0 left-0 h-1 bg-gradient-to-r from-[#186af2] to-[#186af2]"
+                  className="absolute bottom-0 left-0 h-1 bg-gradient-to-r from-[#E86302] to-[#E86302]"
                   initial={{ width: "0%" }}
                   animate={{
                     width: activeService === 5 ? "100%" : "0%",
@@ -432,8 +432,8 @@ export default function ServicesPage() {
                     <ShoppingCart className={cn("h-6 w-6", "text-[#ea4235]")} />
                   </div>
 
-                  <h3 className="text-lg font-bold mb-2">تــصــمــيــم وتــنــفــيــذ المــتــاجــر الإلــكــتــرونــيــة</h3>
-                  <p className="text-gray-600 dark:text-gray-300 text-sm">تــطــويــر مــتــاجــر إلــكــتــرونــيــة مــتــكــامــلــة مــع نــظــام إدارة المــخــزون ونــظــام الــدفــع الآمــن وتــجــربــة شــراء ســلــســة</p>
+                  <h3 className="text-lg font-bold mb-2">المتاجر الإلكترونية المتكاملة</h3>
+                  <p className="text-gray-600 dark:text-gray-300 text-sm">متاجر إلكترونية احترافية مع إدارة المخزون ونظام دفع آمن وتجربة شراء سلسة</p>
                 </div>
 
                 <motion.div
@@ -473,8 +473,8 @@ export default function ServicesPage() {
                     <Video className={cn("h-6 w-6", "text-[#fabc05]")} />
                   </div>
 
-                  <h3 className="text-lg font-bold mb-2">إنــتــاج الــفــيــديــو والــريــلــز</h3>
-                  <p className="text-gray-600 dark:text-gray-300 text-sm">إنــتــاج فــيــديــوهــات وريــلــز احــتــرافــيــة لــمــنــصــات التــواصــل الاجــتــمــاعــي تــجــذب الــمــشــاهــدات وتــعــزز حــضــورك الــرقــمــي</p>
+                  <h3 className="text-lg font-bold mb-2">الصيانة والدعم الفني</h3>
+                  <p className="text-gray-600 dark:text-gray-300 text-sm">دعم فني وتقني متواصل، مع سرعة في الاستجابة والمتابعة لضمان استمرارية عمل موقعك</p>
                 </div>
 
                 <motion.div
@@ -514,8 +514,8 @@ export default function ServicesPage() {
                     <Mic className={cn("h-6 w-6", "text-[#34a853]")} />
                   </div>
 
-                  <h3 className="text-lg font-bold mb-2">تــســجــيــل الــصــوت الــاحــتــرافــي</h3>
-                  <p className="text-gray-600 dark:text-gray-300 text-sm">تــســجــيــل صــوت احــتــرافــي لــفــيــديــوهــاتــك مــع أصــوات عــربــيــة وأجــنــبــيــة لــتــعــزيــز تــأثــيــر مــحــتــواك</p>
+                  <h3 className="text-lg font-bold mb-2">الاستشارات التقنية</h3>
+                  <p className="text-gray-600 dark:text-gray-300 text-sm">استشارات تقنية متخصصة لمساعدتك في اختيار الحلول المناسبة لمشروعك وتحقيق أهدافك</p>
                 </div>
 
                 <motion.div
@@ -531,70 +531,70 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
-      
+
       {/* Our Approach Section */}
       <section className="py-16 bg-muted/30">
         <div className="container px-4 mx-auto">
           <div className="max-w-3xl mx-auto text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4 text-foreground">نــهــجــنــا <span className="text-[#186af2]">الــمــتــمــيــز</span></h2>
+            <h2 className="text-3xl font-bold mb-4 text-foreground">نهجنا <span className="text-[#E86302]">المتميز</span></h2>
             <p className="text-muted-foreground">
-              نــتــبــع مــنــهــجــيــة مــدروســة فــي تــنــفــيــذ مــشــاريــعــنــا لــضــمــان تــحــقــيــق أفــضــل النــتــائــج لــعــمــلائــنــا
+              نتبع منهجية مدروسة في تنفيذ مشاريعنا لضمان تحقيق أفضل النتائج لعملائنا
             </p>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div className="bg-card p-6 rounded-lg shadow-md border border-border hover:border-[#186af2]/50 transition-all">
-              <div className="bg-[#186af2]/10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 border border-[#186af2]/20">
-                <Lightbulb className="h-8 w-8 text-[#186af2]" />
+            <div className="bg-card p-6 rounded-lg shadow-md border border-border hover:border-[#E86302]/50 transition-all">
+              <div className="bg-[#E86302]/10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 border border-[#E86302]/20">
+                <Lightbulb className="h-8 w-8 text-[#E86302]" />
               </div>
-              <h3 className="text-xl font-bold mb-3 text-foreground">الــفــهــم والتــحــلــيــل</h3>
+              <h3 className="text-xl font-bold mb-3 text-foreground">الفهم والتحليل</h3>
               <p className="text-muted-foreground">
-                نــبــدأ بــفــهــم احــتــيــاجــاتــك وتــحــلــيــل وضــعــك الــحــالــي والــســوق المــســتــهــدف لــتــحــديــد أفــضــل الاســتــراتــيــجــيــات
+                نبدأ بفهم احتياجاتك وتحليل وضعك الحالي والسوق المستهدف لتحديد أفضل الحلول التقنية المناسبة
               </p>
             </div>
-            
+
             <div className="bg-card p-6 rounded-lg shadow-md border border-border hover:border-[#ea4235]/50 transition-all">
               <div className="bg-[#ea4235]/10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 border border-[#ea4235]/20">
                 <Zap className="h-8 w-8 text-[#ea4235]" />
               </div>
-              <h3 className="text-xl font-bold mb-3 text-foreground">التــخــطــيــط والإبــداع</h3>
+              <h3 className="text-xl font-bold mb-3 text-foreground">التخطيط والتصميم</h3>
               <p className="text-muted-foreground">
-                نــضــع خــطــة عــمــل مــفــصــلــة ونــطــور أفــكــاراً إبــداعــيــة تــنــاســب هــويــتــك وتــحــقــق أهــدافــك
+                نضع خطة عمل مفصلة ونصمم واجهات عصرية تناسب هويتك وتحقق أهدافك الرقمية
               </p>
             </div>
-            
+
             <div className="bg-card p-6 rounded-lg shadow-md border border-border hover:border-[#fabc05]/50 transition-all">
               <div className="bg-[#fabc05]/10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 border border-[#fabc05]/20">
                 <Target className="h-8 w-8 text-[#fabc05]" />
               </div>
-              <h3 className="text-xl font-bold mb-3 text-foreground">التــنــفــيــذ والتــطــويــر</h3>
+              <h3 className="text-xl font-bold mb-3 text-foreground">التنفيذ والتطوير</h3>
               <p className="text-muted-foreground">
-                نــنــفــذ المــشــروع وفــق أعــلــى مــعــايــيــر الــجــودة مــع الالــتــزام بــالــجــدول الــزمــنــي المــحــدد
+                ننفذ المشروع بأحدث التقنيات وأعلى معايير الجودة مع الالتزام بالجدول الزمني المحدد
               </p>
             </div>
-            
+
             <div className="bg-card p-6 rounded-lg shadow-md border border-border hover:border-[#34a853]/50 transition-all">
               <div className="bg-[#34a853]/10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 border border-[#34a853]/20">
                 <Users className="h-8 w-8 text-[#34a853]" />
               </div>
-              <h3 className="text-xl font-bold mb-3 text-foreground">المــتــابــعــة والتــحــســيــن</h3>
+              <h3 className="text-xl font-bold mb-3 text-foreground">المتابعة والدعم</h3>
               <p className="text-muted-foreground">
-                نــقــدم دعــمــاً مــســتــمــراً ونــتــابــع الأداء لــتــحــســيــن النــتــائــج وضــمــان تــحــقــيــق الأهــداف المــرجــوة
+                نقدم دعماً فنياً متواصلاً ونتابع الأداء لتحسين النتائج وضمان تحقيق الأهداف المرجوة
               </p>
             </div>
           </div>
         </div>
       </section>
-      
+
       {/* CTA Banner */}
-      <CtaBanner 
-        title="هــل تــحــتــاج إلــى خــدمــاتــنــا؟"
-        description="تــواصــل مــعــنــا الــيــوم لــمــنــاقــشــة مــشــروعــك وكــيــف يــمــكــنــنــا مــســاعــدتــك فــي تــحــقــيــق أهــدافــك"
-        buttonText="احــصــل عــلــى اســتــشــارة مــجــانــيــة"
+      <CtaBanner
+        title="جاهز لبدء مشروعك؟"
+        description="تواصل معنا اليوم لمناقشة مشروعك وكيف يمكننا مساعدتك في تحويل فكرتك لواقع رقمي"
+        buttonText="احصل على استشارة مجانية"
         buttonLink="/contact"
         variant="blue"
       />
-      
+
       <Footer />
     </div>
   )
@@ -604,7 +604,7 @@ export default function ServicesPage() {
 function ServiceCard({ service }: { service: Service }) {
   const [isHovered, setIsHovered] = useState(false);
   const [isExpanded, setIsExpanded] = useState(false);
-  
+
   return (
     <motion.div
       className="relative rounded-xl overflow-hidden shadow-lg transition-all duration-300 h-full bg-white dark:bg-gray-900"
@@ -617,15 +617,15 @@ function ServiceCard({ service }: { service: Service }) {
       layout
     >
       <div className={`absolute inset-0 transition-opacity duration-300 ${service.bgColor} opacity-30 dark:opacity-20`} />
-      
+
       <div className="relative z-10 p-6 flex flex-col h-full" dir="rtl" >
         <div className={`w-16 h-16 rounded-lg flex items-center justify-center mb-4 ${service.bgColor} dark:bg-opacity-30`}>
           <service.icon className={`h-8 w-8 ${service.color}`} />
         </div>
-        
+
         <h3 className="text-xl font-bold mb-3">{service.title}</h3>
         <p className="text-gray-600 dark:text-gray-300 mb-4 flex-grow">{service.description}</p>
-        
+
         {service.features && (
           <AnimatePresence>
             {isExpanded && (
@@ -653,10 +653,10 @@ function ServiceCard({ service }: { service: Service }) {
             )}
           </AnimatePresence>
         )}
-        
+
         <div className="flex justify-between items-center">
-          <Button 
-            variant="ghost" 
+          <Button
+            variant="ghost"
             className={`group justify-start p-0 hover:bg-transparent ${service.color}`}
             asChild
           >
@@ -665,7 +665,7 @@ function ServiceCard({ service }: { service: Service }) {
               <ArrowRight className="mr-2 h-4 w-4 transition-transform group-hover:-translate-x-1" />
             </Link>
           </Button>
-          
+
           {service.features && (
             <Button
               variant="outline"
@@ -681,12 +681,12 @@ function ServiceCard({ service }: { service: Service }) {
           )}
         </div>
       </div>
-      
+
       <motion.div
         className="absolute bottom-0 left-0 h-1"
         style={{
           backgroundImage: service.id % 4 === 1
-            ? "linear-gradient(to right, #186af2, #186af2)"
+            ? "linear-gradient(to right, #E86302, #E86302)"
             : service.id % 4 === 2
               ? "linear-gradient(to right, #ea4235, #ea4235)"
               : service.id % 4 === 3
@@ -703,7 +703,7 @@ function ServiceCard({ service }: { service: Service }) {
 // Feature Card Component
 function FeatureCard({ icon, title, description }: FeatureCardProps) {
   return (
-    <motion.div 
+    <motion.div
       className="bg-white dark:bg-gray-900 p-8 rounded-xl shadow-lg relative overflow-hidden border border-gray-100 dark:border-gray-800"
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
@@ -727,26 +727,26 @@ function FeatureCard({ icon, title, description }: FeatureCardProps) {
 function ServicePreviewCard({ title, icon, color }: { title: string; icon: React.ReactNode; color: string }) {
   const [rotateX, setRotateX] = useState(0);
   const [rotateY, setRotateY] = useState(0);
-  
+
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
     const card = e.currentTarget;
     const rect = card.getBoundingClientRect();
     const x = e.clientX - rect.left;
     const y = e.clientY - rect.top;
-    
+
     // Calculate rotation values based on mouse position
     const rotateXValue = ((y - rect.height / 2) / (rect.height / 2)) * 10;
     const rotateYValue = ((rect.width / 2 - x) / (rect.width / 2)) * 10;
-    
+
     setRotateX(rotateXValue);
     setRotateY(rotateYValue);
   };
-  
+
   const handleMouseLeave = () => {
     setRotateX(0);
     setRotateY(0);
   };
-  
+
   const getGradient = () => {
     switch (color) {
       case 'blue':
@@ -759,7 +759,7 @@ function ServicePreviewCard({ title, icon, color }: { title: string; icon: React
         return 'bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900/20 dark:to-gray-800/20';
     }
   };
-  
+
   return (
     <motion.div
       className={`relative rounded-xl overflow-hidden p-6 h-80 ${getGradient()} shadow-lg cursor-pointer`}
@@ -780,10 +780,10 @@ function ServicePreviewCard({ title, icon, color }: { title: string; icon: React
         <div className="absolute -right-10 -top-10 w-40 h-40 bg-gradient-to-bl from-white/80 dark:from-white/10 opacity-70 rounded-full blur-2xl"></div>
         <div className="absolute -left-10 -bottom-10 w-40 h-40 bg-gradient-to-tr from-white/80 dark:from-white/10 opacity-70 rounded-full blur-2xl"></div>
       </div>
-      
+
       <div className="relative z-10 h-full flex flex-col">
         <div className="flex-1 flex flex-col items-center justify-center">
-          <motion.div 
+          <motion.div
             className="mb-6 transform"
             style={{ transform: 'translateZ(30px)' }}
             animate={{ y: [0, -10, 0] }}
@@ -795,8 +795,8 @@ function ServicePreviewCard({ title, icon, color }: { title: string; icon: React
             {title}
           </h3>
           <div className="mt-6 transform" style={{ transform: 'translateZ(40px)' }}>
-            <Button 
-              variant="outline" 
+            <Button
+              variant="outline"
               className="rounded-full bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm border-none shadow-md"
             >
               استكشف الخدمة
@@ -816,8 +816,8 @@ const services = [
     title: "تطوير المواقع الإلكترونية",
     description: "نصمم ونطور مواقع متطورة تجمع بين الجمال والأداء القوي",
     icon: Globe,
-    color: "text-[#186af2]",
-    bgColor: "bg-[#186af2]/10",
+    color: "text-[#E86302]",
+    bgColor: "bg-[#E86302]/10",
     features: [
       "تصميم موقع متجاوب مع جميع الأجهزة",
       "تحسين تجربة المستخدم وواجهات سهلة الاستخدام",
@@ -880,8 +880,8 @@ const services = [
     title: "الهوية البصرية",
     description: "تصميم هويات بصرية مميزة تعكس قيم علامتك التجارية",
     icon: PenTool,
-    color: "text-[#186af2]",
-    bgColor: "bg-[#186af2]/10",
+    color: "text-[#E86302]",
+    bgColor: "bg-[#E86302]/10",
     features: [
       "تصميم شعار فريد وملهم",
       "نظام ألوان وخطوط متناسق",
@@ -944,8 +944,8 @@ const services = [
     title: "التحليلات وقياس الأداء",
     description: "تقارير تحليلية مفصلة لقياس أداء حملاتك وتحسينها باستمرار",
     icon: BarChart2,
-    color: "text-[#186af2]",
-    bgColor: "bg-[#186af2]/10",
+    color: "text-[#E86302]",
+    bgColor: "bg-[#E86302]/10",
     features: [
       "إعداد وتكوين أدوات التحليل",
       "تتبع مؤشرات الأداء الرئيسية",

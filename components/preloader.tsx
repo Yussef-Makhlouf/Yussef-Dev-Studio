@@ -43,18 +43,18 @@ export function Preloader() {
       <div className="relative flex flex-col items-center">
         <div className="relative w-36 h-36 mb-6">
           <div className={cn(
-            "absolute inset-0 rounded-full border-2 border-[#186af2]/30 animate-spin",
+            "absolute inset-0 rounded-full border-2 border-[#E86302]/30 animate-spin",
             isLoading ? "opacity-100" : "opacity-0"
           )} style={{ animationDuration: '3s' }} />
-          
+
           <div className={cn(
-            "absolute inset-0 rounded-full border-2 border-transparent border-t-[#186af2] animate-spin",
+            "absolute inset-0 rounded-full border-2 border-transparent border-t-[#E86302] animate-spin",
             isLoading ? "opacity-100" : "opacity-0"
           )} style={{ animationDuration: '1.5s' }} />
-          
+
           <Image
             src="/logo.png"
-            alt="الفشني للإعلان والعلاقات العامة"
+            alt="Yussef Dev Studio"
             fill
             className={cn(
               "object-contain z-10 transition-all duration-1000",
@@ -62,14 +62,14 @@ export function Preloader() {
             )}
           />
         </div>
-        
+
         <div className="w-64 h-1.5 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
-          <div 
-            className="h-full bg-[#186af2] transition-all duration-300 ease-out"
+          <div
+            className="h-full bg-[#E86302] transition-all duration-300 ease-out"
             style={{ width: `${progress}%` }}
           />
         </div>
-        
+
         <div className="mt-4 flex flex-col items-center">
           <p className="text-sm text-foreground/70">
             {progress}%
@@ -78,10 +78,10 @@ export function Preloader() {
             جاري التحميل...
           </p>
         </div>
-        
+
         <div className="absolute -z-10">
-          <div className="w-40 h-40 rounded-full bg-[#186af2]/10 blur-xl animate-pulse" 
-               style={{ animationDuration: '2s' }} />
+          <div className="w-40 h-40 rounded-full bg-[#E86302]/10 blur-xl animate-pulse"
+            style={{ animationDuration: '2s' }} />
         </div>
       </div>
     </div>

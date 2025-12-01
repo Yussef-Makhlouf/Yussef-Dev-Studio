@@ -44,8 +44,8 @@ const designServices: Service[] = [
     title: "الهوية البصرية",
     description: "تصميم هويات بصرية متكاملة تعكس قيم علامتك التجارية وتميزها",
     icon: PenTool,
-    color: "text-[#186af2]",
-    bgColor: "bg-[#186af2]/10",
+    color: "text-[#E86302]",
+    bgColor: "bg-[#E86302]/10",
     features: [
       "تصميم شعار مميز وفريد",
       "نظام ألوان وخطوط متناسق",
@@ -104,8 +104,8 @@ const designServices: Service[] = [
     title: "تصميم واجهات المستخدم",
     description: "تصميم واجهات مستخدم جذابة وسهلة الاستخدام للمواقع والتطبيقات",
     icon: Layers,
-    color: "text-[#186af2]",
-    bgColor: "bg-[#186af2]/10",
+    color: "text-[#E86302]",
+    bgColor: "bg-[#E86302]/10",
     features: [
       "تصميم واجهات المواقع الإلكترونية",
       "تصميم واجهات التطبيقات",

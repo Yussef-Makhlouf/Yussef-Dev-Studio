@@ -2,42 +2,57 @@
 
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
-import { ChevronLeft, Award, Users, Target, Lightbulb, TrendingUp, CheckCircle } from "lucide-react"
-import Image from "next/image"
+import { ChevronLeft, Headphones, Zap, Award, Users, Clock, Shield } from "lucide-react"
 import Link from "next/link"
 
-const reasons = [
+const advantages = [
   {
     id: 1,
-    title: "خبرة واسعة",
-    description: "نمتلك خبرة تمتد لسنوات في مجال الإعلان والتسويق الرقمي، مما يمكننا من تقديم حلول مبتكرة وفعالة",
-    icon: Award,
-    color: "text-[#186af2]",
-    bgColor: "bg-[#186af2]/10",
+    title: "دعم فني وتقني متواصل",
+    description: "نوفر دعم فني مستمر طوال مراحل المشروع وبعد الاستلام، مع إمكانية الاستعلام والمتابعة في أي وقت",
+    icon: Headphones,
+    color: "text-[#E86302]",
+    bgColor: "bg-[#E86302]/10",
   },
   {
     id: 2,
-    title: "فريق متخصص",
-    description: "يضم فريقنا نخبة من المتخصصين في مختلف مجالات التسويق والتصميم والبرمجة لتلبية جميع احتياجاتك",
-    icon: Users,
-    color: "text-[#ea4235]",
-    bgColor: "bg-[#ea4235]/10",
+    title: "سرعة في التواصل والمتابعة",
+    description: "نلتزم بالرد السريع والمتابعة المستمرة لضمان سير العمل بسلاسة وتحقيق أفضل النتائج",
+    icon: Zap,
+    color: "text-[#E86302]",
+    bgColor: "bg-[#E86302]/10",
   },
   {
     id: 3,
-    title: "حلول إبداعية",
-    description: "نقدم أفكاراً إبداعية فريدة تساعد علامتك التجارية على التميز والبروز وسط المنافسة",
-    icon: Lightbulb,
-    color: "text-[#fabc05]",
-    bgColor: "bg-[#fabc05]/10",
+    title: "تنفيذ احترافي في المواعيد",
+    description: "نحرص على الالتزام بالمواعيد المحددة مع تقديم جودة عالية في كل مرحلة من مراحل التنفيذ",
+    icon: Clock,
+    color: "text-[#E86302]",
+    bgColor: "bg-[#E86302]/10",
   },
   {
     id: 4,
-    title: "نتائج ملموسة",
-    description: "نركز على تحقيق نتائج قابلة للقياس تساهم في نمو أعمالك وزيادة عائد الاستثمار",
-    icon: TrendingUp,
-    color: "text-[#34a853]",
-    bgColor: "bg-[#34a853]/10",
+    title: "جودة عالية وتجربة استخدام مثالية",
+    description: "نركز على تقديم حلول رقمية بأعلى معايير الجودة مع تجربة استخدام سلسة ومريحة",
+    icon: Award,
+    color: "text-[#E86302]",
+    bgColor: "bg-[#E86302]/10",
+  },
+  {
+    id: 5,
+    title: "حلول مخصصة حسب احتياجاتك",
+    description: "نقدم خدمات مخصصة تناسب احتياجات كل عميل سواء كان مؤسسة أو شركة صغيرة أو وكالة تسويق",
+    icon: Users,
+    color: "text-[#E86302]",
+    bgColor: "bg-[#E86302]/10",
+  },
+  {
+    id: 6,
+    title: "خبرة في العمل مع مختلف القطاعات",
+    description: "لدينا خبرة واسعة في العمل مع شركات الدعاية والإعلان والتسويق والمؤسسات المختلفة",
+    icon: Shield,
+    color: "text-[#E86302]",
+    bgColor: "bg-[#E86302]/10",
   },
 ]
 
@@ -46,48 +61,35 @@ export function WhyChooseUs() {
     <section className="py-16 bg-muted/30">
       <div className="container px-4 mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold mb-4 text-foreground">لــمــاذا <span className="text-[#186af2]">تــخــتــارنــا؟</span></h2>
+          <h2 className="text-3xl font-bold mb-4 text-foreground">لماذا <span className="text-[#E86302]">تختارنا؟</span></h2>
           <p className="text-muted-foreground max-w-3xl mx-auto">
-            نــحــن نــتــمــيــز بــمــجــمــوعــة مــن الخــصــائــص الــتــي تــجــعــلــنــا الخــيــار الأمــثــل لــشــركــائــنــا وعــمــلائــنــا
+            نتميز بمجموعة من المزايا التي تجعلنا الخيار الأمثل لمشروعك الرقمي
           </p>
         </div>
-        
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div className="bg-card p-6 rounded-lg shadow-md border border-border hover:border-[#186af2]/50 transition-all">
-            <div className="bg-[#186af2]/10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 border border-[#186af2]/20">
-              <Award className="h-8 w-8 text-[#186af2]" />
-            </div>
-            <h3 className="text-xl font-bold mb-3 text-foreground">الــتــمــيــز والإبــداع</h3>
-            <p className="text-muted-foreground">
-              نــســعــى دائــمــاً لــتــقــديــم أفــكــار مــبــتــكــرة وحــلــول إبــداعــيــة تــتــجــاوز تــوقــعــات عــمــلائــنــا وتــحــقــق أهــدافــهــم بــطــرق غــيــر تــقــلــيــديــة
-            </p>
-          </div>
-          
-          <div className="bg-card p-6 rounded-lg shadow-md border border-border hover:border-[#ea4235]/50 transition-all">
-            <div className="bg-[#ea4235]/10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 border border-[#ea4235]/20">
-              <Users className="h-8 w-8 text-[#ea4235]" />
-            </div>
-            <h3 className="text-xl font-bold mb-3 text-foreground">الــشــراكــة والــتــعــاون</h3>
-            <p className="text-muted-foreground">
-              نــؤمــن بــأهــمــيــة بــنــاء عــلاقــات قــويــة مــع عــمــلائــنــا، والــعــمــل كــشــركــاء حــقــيــقــيــيــن لــهــم فــي رحــلــة نــجــاحــهــم وتــطــورهــم
-            </p>
-          </div>
-          
-          <div className="bg-card p-6 rounded-lg shadow-md border border-border hover:border-[#fabc05]/50 transition-all">
-            <div className="bg-[#fabc05]/10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 border border-[#fabc05]/20">
-              <Target className="h-8 w-8 text-[#fabc05]" />
-            </div>
-            <h3 className="text-xl font-bold mb-3 text-foreground">الالــتــزام بــالــنــتــائــج</h3>
-            <p className="text-muted-foreground">
-              نــركــز عــلــى تــحــقــيــق نــتــائــج مــلــمــوســة وقــابــلــة لــلــقــيــاس لــعــمــلائــنــا، ونــتــحــمــل المــســؤولــيــة الــكــامــلــة عــن نــجــاح مــشــاريــعــنــا
-            </p>
-          </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {advantages.map((advantage, index) => (
+            <motion.div
+              key={advantage.id}
+              className="bg-card p-6 rounded-xl shadow-md border border-border hover:border-[#E86302]/50 transition-all hover:shadow-lg"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: index * 0.1 }}
+              viewport={{ once: true }}
+            >
+              <div className={`${advantage.bgColor} p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 border border-[#E86302]/20`}>
+                <advantage.icon className={`h-8 w-8 ${advantage.color}`} />
+              </div>
+              <h3 className="text-xl font-bold mb-3 text-foreground">{advantage.title}</h3>
+              <p className="text-muted-foreground leading-relaxed">{advantage.description}</p>
+            </motion.div>
+          ))}
         </div>
-        
+
         <div className="mt-10 text-center">
-          <Button asChild className="bg-[#186af2] text-white">
+          <Button asChild className="bg-[#E86302] hover:bg-[#c75502] text-white">
             <Link href="/about">
-              تــعــرف عــلــيــنــا أكــثــر
+              تعرف علينا أكثر
               <ChevronLeft className="mr-2 h-4 w-4" />
             </Link>
           </Button>

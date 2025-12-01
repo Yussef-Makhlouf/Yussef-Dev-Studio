@@ -39,11 +39,11 @@ const handicrafts = localFont({
 })
 
 export const metadata: Metadata = {
-  title: "الفشني للتسويق الرقمي",
-  description: "شركة الفشني للتسويق الرقمي - معرض أعمالنا ومشاريعنا",
+  title: "Yussef Dev Studio - تطوير المواقع والتطبيقات",
+  description: "Yussef Dev Studio - استوديو متخصص في تصميم وتطوير المواقع الإلكترونية وتطبيقات الويب",
   icons: {
-    icon: "/logo.png",
-        
+    icon: "/favicon.png",
+
   },
 }
 

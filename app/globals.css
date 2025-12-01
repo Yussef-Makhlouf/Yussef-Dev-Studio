@@ -15,77 +15,103 @@ body {
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 0 0% 6.7%; /* #111111 */
+    --foreground: 210 11% 15%;
+    /* #232A2E */
     --card: 0 0% 100%;
-    --card-foreground: 0 0% 6.7%; /* #111111 */
+    --card-foreground: 210 11% 15%;
+    /* #232A2E */
     --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 6.7%; /* #111111 */
-    --primary: 217 90% 52%; /* #186af2 */
-    --primary-foreground: 0 0% 98%;
-    --secondary: 240 5.9% 96.1%;
-    --secondary-foreground: 0 0% 6.7%; /* #111111 */
-    --muted: 240 4.8% 95.9%;
-    --muted-foreground: 240 3.8% 46.1%;
-    --accent: 240 4.8% 95.9%;
-    --accent-foreground: 0 0% 6.7%; /* #111111 */
-    --destructive: 4 90% 56%; /* #ea4235 */
-    --destructive-foreground: 0 0% 98%;
-    --border: 240 5.9% 90%;
-    --input: 240 5.9% 90%;
-    --ring: 217 90% 52%; /* #186af2 */
-    --chart-1: 217 90% 52%; /* #186af2 */
-    --chart-2: 4 90% 56%; /* #ea4235 */
-    --chart-3: 43 95% 50%; /* #fabc05 */
-    --chart-4: 142 63% 43%; /* #34a853 */
-    --chart-5: 0 0% 90%; /* light color for dark mode */
-    --radius: 0.5rem;
-    --sidebar-background: 0 0% 98%;
-    --sidebar-foreground: 0 0% 6.7%; /* #111111 */
-    --sidebar-primary: 217 90% 52%; /* #186af2 */
-    --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 240 4.8% 95.9%;
-    --sidebar-accent-foreground: 0 0% 6.7%; /* #111111 */
-    --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217 90% 52%; /* #186af2 */
-    --grid-size: 40px;
-    --grid-color: 240 10% 90%;
-    --footer-grid-color: 240 10% 20%;
-  }
-  .dark {
-    --background: 0 0% 6.7%; /* #111111 */
-    --foreground: 0 0% 98%;
-    --card: 0 0% 10%;
-    --card-foreground: 0 0% 98%;
-    --popover: 0 0% 6.7%; /* #111111 */
-    --popover-foreground: 0 0% 98%;
-    --primary: 217 90% 52%; /* #186af2 */
+    --popover-foreground: 210 11% 15%;
+    /* #232A2E */
+    --primary: 24 98% 46%;
+    /* #E86302 */
     --primary-foreground: 0 0% 100%;
-    --secondary: 240 3.7% 15.9%;
-    --secondary-foreground: 0 0% 98%;
-    --muted: 240 3.7% 15.9%;
-    --muted-foreground: 240 5% 64.9%;
-    --accent: 240 3.7% 15.9%;
-    --accent-foreground: 0 0% 98%;
-    --destructive: 4 90% 56%; /* #ea4235 */
-    --destructive-foreground: 0 0% 98%;
-    --border: 240 3.7% 15.9%;
-    --input: 240 3.7% 15.9%;
-    --ring: 217 90% 52%; /* #186af2 */
-    --chart-1: 217 90% 52%; /* #186af2 */
-    --chart-2: 4 90% 56%; /* #ea4235 */
-    --chart-3: 43 95% 50%; /* #fabc05 */
-    --chart-4: 142 63% 43%; /* #34a853 */
-    --chart-5: 0 0% 90%; /* light color for dark mode */
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 217 90% 52%; /* #186af2 */
+    --secondary: 0 0% 96.1%;
+    --secondary-foreground: 210 11% 15%;
+    /* #232A2E */
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 0 0% 26.7%;
+    --accent: 0 0% 96.1%;
+    --accent-foreground: 210 11% 15%;
+    /* #232A2E */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 24 98% 46%;
+    /* #E86302 */
+    --chart-1: 24 98% 46%;
+    /* #E86302 */
+    --chart-2: 210 11% 15%;
+    /* #232A2E */
+    --chart-3: 0 0% 96.1%;
+    /* #F5F5F5 */
+    --chart-4: 24 98% 56%;
+    /* lighter orange */
+    --chart-5: 0 0% 90%;
+    --radius: 0.75rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 210 11% 15%;
+    /* #232A2E */
+    --sidebar-primary: 24 98% 46%;
+    /* #E86302 */
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217 90% 52%; /* #186af2 */
-    --grid-color: 240 10% 25%;
-    --footer-grid-color: 240 10% 50%;
+    --sidebar-accent: 0 0% 96.1%;
+    --sidebar-accent-foreground: 210 11% 15%;
+    /* #232A2E */
+    --sidebar-border: 0 0% 91%;
+    --sidebar-ring: 24 98% 46%;
+    /* #E86302 */
+    --grid-size: 40px;
+    --grid-color: 0 0% 90%;
+    --footer-grid-color: 0 0% 20%;
+  }
+
+  .dark {
+    --background: 210 11% 15%;
+    /* #232A2E */
+    --foreground: 0 0% 98%;
+    --card: 210 11% 10%;
+    --card-foreground: 0 0% 98%;
+    --popover: 210 11% 15%;
+    /* #232A2E */
+    --popover-foreground: 0 0% 98%;
+    --primary: 24 98% 46%;
+    /* #E86302 */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 11% 20%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 210 11% 20%;
+    --muted-foreground: 0 0% 64.9%;
+    --accent: 210 11% 20%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 210 11% 20%;
+    --input: 210 11% 20%;
+    --ring: 24 98% 46%;
+    /* #E86302 */
+    --chart-1: 24 98% 46%;
+    /* #E86302 */
+    --chart-2: 210 11% 15%;
+    /* #232A2E */
+    --chart-3: 0 0% 96.1%;
+    /* #F5F5F5 */
+    --chart-4: 24 98% 56%;
+    /* lighter orange */
+    --chart-5: 0 0% 90%;
+    --sidebar-background: 210 11% 10%;
+    --sidebar-foreground: 0 0% 95.9%;
+    --sidebar-primary: 24 98% 46%;
+    /* #E86302 */
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 11% 20%;
+    --sidebar-accent-foreground: 0 0% 95.9%;
+    --sidebar-border: 210 11% 20%;
+    --sidebar-ring: 24 98% 46%;
+    /* #E86302 */
+    --grid-color: 210 11% 25%;
+    --footer-grid-color: 210 11% 50%;
   }
 }
 
@@ -93,10 +119,11 @@ body {
   * {
     @apply border-border;
   }
+
   body {
     @apply bg-background text-foreground relative min-h-screen;
   }
-  
+
   /* Grid background */
   body::before {
     content: "";
@@ -105,7 +132,7 @@ body {
     left: 0;
     right: 0;
     bottom: 0;
-    background-image: 
+    background-image:
       linear-gradient(to right, hsl(var(--grid-color)) 1px, transparent 1px),
       linear-gradient(to bottom, hsl(var(--grid-color)) 1px, transparent 1px);
     background-size: var(--grid-size) var(--grid-size);
@@ -113,10 +140,10 @@ body {
     z-index: -1;
     pointer-events: none;
   }
-  
+
   /* Footer grid pattern */
   .bg-grid-pattern {
-    background-image: 
+    background-image:
       linear-gradient(to right, hsl(var(--footer-grid-color)) 1px, transparent 1px),
       linear-gradient(to bottom, hsl(var(--footer-grid-color)) 1px, transparent 1px);
     background-size: calc(var(--grid-size) / 1.5) calc(var(--grid-size) / 1.5);
@@ -125,7 +152,7 @@ body {
 
 /* Add text-gradient class for the hero section */
 .text-gradient {
-  @apply bg-clip-text text-transparent bg-gradient-to-r from-[#186af2] via-[#4285f4] to-[#3b78e7];
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-[#E86302] via-[#ff8534] to-[#f07a1f];
 }
 
 /* Add pulsating glow effect */
@@ -134,11 +161,14 @@ body {
 }
 
 @keyframes pulse {
-  0%, 100% {
-    filter: drop-shadow(0 0 0.5rem rgba(24, 106, 242, 0.1));
+
+  0%,
+  100% {
+    filter: drop-shadow(0 0 0.5rem rgba(232, 99, 2, 0.1));
   }
+
   50% {
-    filter: drop-shadow(0 0 1rem rgba(24, 106, 242, 0.3));
+    filter: drop-shadow(0 0 1rem rgba(232, 99, 2, 0.3));
   }
 }
 
@@ -156,14 +186,14 @@ body {
   inset: 0;
   z-index: -1;
   opacity: 0;
-  background: linear-gradient(225deg, 
-    rgba(24, 106, 242, 0.1), 
-    transparent 40%);
+  background: linear-gradient(225deg,
+      rgba(232, 99, 2, 0.1),
+      transparent 40%);
   transition: opacity 0.3s ease;
 }
 
 .card-hover:hover {
-  @apply shadow-md border-[#186af2]/20;
+  @apply shadow-md border-[#E86302]/20;
   transform: translateY(-2px);
 }
 
@@ -173,27 +203,6 @@ body {
 
 .service-item {
   @apply relative overflow-hidden rounded-xl p-6 transition-all duration-300 hover:shadow-lg card-hover;
-}
-
-.service-item::before {
-  content: "";
-  @apply absolute inset-0 bg-gradient-to-br opacity-0 transition-opacity duration-300;
-}
-
-.service-item:nth-child(3n + 1)::before {
-  @apply from-[#186af2]/10 to-[#186af2]/5 dark:from-[#186af2]/20 dark:to-[#186af2]/10;
-}
-
-.service-item:nth-child(3n + 2)::before {
-  @apply from-[#ea4235]/10 to-[#ea4235]/5 dark:from-[#ea4235]/20 dark:to-[#ea4235]/10;
-}
-
-.service-item:nth-child(3n + 3)::before {
-  @apply from-[#fabc05]/10 to-[#fabc05]/5 dark:from-[#fabc05]/20 dark:to-[#fabc05]/10;
-}
-
-.service-item:hover::before {
-  @apply opacity-100;
 }
 
 .portfolio-grid {
@@ -216,7 +225,7 @@ body {
 
 .glow-dot {
   @apply absolute rounded-full;
-  background: radial-gradient(circle, rgba(24, 106, 242, 0.5) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(232, 99, 2, 0.5) 0%, transparent 70%);
   filter: blur(15px);
   opacity: 0.1;
   animation: float 10s infinite;
@@ -255,15 +264,20 @@ body {
 }
 
 @keyframes float {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translate(0, 0);
   }
+
   25% {
     transform: translate(10px, 10px);
   }
+
   50% {
     transform: translate(5px, -5px);
   }
+
   75% {
     transform: translate(-10px, 5px);
   }
