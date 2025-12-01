@@ -23,11 +23,11 @@ export default function AboutPage() {
                 <span className="font-medium">مــن نــحــن</span>
               </div>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight text-foreground">
-                نــحــن <span className="text-[#E86302] pulse-glow">Yussef Dev Studio </span>
-                <br className="hidden md:block" />للدعـــايـــه و الاعـــلان
+                نــحــن <span className="text-[#E86302] pulse-glow">Yussef Dev Studio</span>
+                <br className="hidden md:block" />نـحـن نُطوّر الـتـجـارب الرقـمـيـة
               </h1>
               <p className="text-muted-foreground text-lg mb-8 max-w-2xl md:mr-0 mx-auto">
-                شــركــة رائــدة فــي مــجــال التـــسويق الــرقــــمي، نــســعــى لــتــقــديــم حــلــول إبــداعــيــة تــســاعــد عــمــلائــنــا عــلــى تــحــقــيــق أهــدافــهــم وتــعــزيــز تــواجــدهــم فــي الســوق
+                نقدم حلول برمجية متكاملة — تصميم وتطوير مواقع وتطبيقات ويب، تحسين الظهور في محركات البحث، استضافة ودعم فني، وإعادة تطوير المتاجر والمواقع. نعمل مع المؤسسات، والشركات الصغيرة والمتوسطة، ووكالات الدعاية والتسويق لتسريع نمو أعمالهم رقمياً.
               </p>
               <div className="flex flex-wrap gap-4 justify-center md:justify-end">
                 <Button asChild size="lg" variant="default">
@@ -110,13 +110,13 @@ export default function AboutPage() {
                 <span className="text-[#E86302]">قــصــتــنــا</span> ورحــلــتــنــا
               </h2>
               <p className="text-muted-foreground mb-6">
-                تــأســســت شــركــة Yussef Dev Studio للــتسويق الــرقــــمي عــام 2022 بــرؤيــة واضــحــة لــتــقــديــم خــدمــات إعــلانــيــة مــبــتــكــرة تــلــبــي احــتــيــاجــات الســوق المــحــلــي والإقــلــيــمــي. بــدأنــا بــفــريــق صــغــيــر مــن المــبــدعــيــن المــتــحــمــســيــن، وتــوســعــنــا عــامــاً بــعــد عــام لــنــصــبــح واحــدة مــن أبــرز الشــركــات فــي مــجــالــنــا.
+                تأسست Yussef Dev Studio برؤية واضحة: تقديم حلول رقمية عملية وقابلة للنمو تُمكّن المؤسسات والشركات من الوصول إلى عملائها بكفاءة أكبر. بدأنا بفريق صغير متخصّص ثم تطورنا على مدار السنوات لنقدّم خدمات متكاملة تشمل التطوير، التصميم، والـSEO.
               </p>
               <p className="text-muted-foreground mb-6">
-                عــبــر الســنــوات، عــمــلــنــا مــع مــئــات العــلامــات التــجــاريــة المــحــلــيــة والعــالــمــيــة، مــســاعــديــن إيــاهــم عــلــى بــنــاء هــويــة قــويــة وتــحــقــيــق أهــدافــهــم التــســويــقــيــة. نــفــتــخــر بــالعــلاقــات طــويــلــة الأمــد الــتــي بــنــيــنــاهــا مــع عــمــلائــنــا، والــتــي تــعــتــمــد عــلــى الثــقــة المــتــبــادلــة والنــتــائــج المــلــمــوســة.
+                نعمل بشراكات طويلة الأمد مع عملائنا ونفهم تحديات كل عمل على حدة، لذلك نصمم حلول مخصّصة تضمن نتائج قابلة للقياس وتحسين مستمر للأداء وتجربة المستخدم.
               </p>
               <p className="text-muted-foreground">
-                الــيــوم، يــضــم فــريــقــنــا خــبــراء مــتــخــصــصــيــن فــي مــخــتــلــف مــجــالات الإعــلان والتــســويــق والتــصــمــيــم والـــــبرمجــــــه، مــلــتــزمــيــن بــتــقــديــم أعــلــى مــســتــويــات الجــودة والإبــداع لــكــل عــمــيــل.
+                فريقنا يجمع بين مهارات التصميم، التطوير، والتسويق الرقمي لتقديم نهج متوازن يضمن تحويل الأفكار إلى منتجات رقمية عملية تحقق أهداف العمل.
               </p>
             </div>
           </div>
@@ -129,7 +129,7 @@ export default function AboutPage() {
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold mb-4 text-foreground">قــيــمــنــا <span className="text-[#E86302]">ومــبــادئــنــا</span></h2>
             <p className="text-muted-foreground max-w-3xl mx-auto">
-              نــؤمــن بــأن نــجــاحــنــا يــعــتــمــد عــلــى مــجــمــوعــة مــن القــيــم الأســاســيــة الــتــي تــوجــه كــل قــراراتــنــا وأعــمــالــنــا
+              نؤمن بأن نجاح عملائنا هو مقياس نجاحنا، لذلك نلتزم بمجموعة قيم توجه كل أعمالنا وقراراتنا.
             </p>
           </div>
 
@@ -140,7 +140,7 @@ export default function AboutPage() {
               </div>
               <h3 className="text-xl font-bold mb-3 text-foreground">الــتــمــيــز والإبــداع</h3>
               <p className="text-muted-foreground">
-                نــســعــى دائــمــاً لــتــقــديــم أفــكــار مــبــتــكــرة وحــلــول إبــداعــيــة تــتــجــاوز تــوقــعــات عــمــلائــنــا وتــحــقــق أهــدافــهــم بــطــرق غــيــر تــقــلــيــديــة
+                نقدم حلول برمجية وتصميمية مبتكرة تركز على قابلية التوسعة وسهولة الاستخدام مع نتائج مرئية وأداء عالي.
               </p>
             </div>
 
@@ -150,7 +150,7 @@ export default function AboutPage() {
               </div>
               <h3 className="text-xl font-bold mb-3 text-foreground">الشــراكــة والتــعــاون</h3>
               <p className="text-muted-foreground">
-                نــؤمــن بــأهــمــيــة بــنــاء عــلاقــات قــويــة مــع عــمــلائــنــا، والعــمــل كــشــركــاء حــقــيــقــيــيــن لــهــم فــي رحــلــة نــجــاحــهــم وتــطــورهــم
+                نتعامل مع عملائنا كشركاء حقيقيين ونقدّم استشارات تقنية وتسويقية تستهدف نمو عملهم وتحسين العائد على الاستثمار.
               </p>
             </div>
 
@@ -160,7 +160,7 @@ export default function AboutPage() {
               </div>
               <h3 className="text-xl font-bold mb-3 text-foreground">الالــتــزام بالنــتــائــج</h3>
               <p className="text-muted-foreground">
-                نــركــز عــلــى تــحــقــيــق نــتــائــج مــلــمــوســة وقــابــلــة لــلــقــيــاس لــعــمــلائــنــا، ونــتــحــمــل المــســؤولــيــة الكــامــلــة عــن نــجــاح مــشــاريــعــنــا
+                نلتزم بنتائج قابلة للقياس: زيادات في الزيارات، تحسينات في التحويل، وسرعة تحميل أفضل وتجربة مستخدم محسّنة.
               </p>
             </div>
           </div>
@@ -176,7 +176,7 @@ export default function AboutPage() {
                 <span className="text-[#E86302]">لــمــاذا</span> تــخــتــارنــا؟
               </h2>
               <p className="text-muted-foreground mb-8">
-                نــحــن نــتــمــيــز بــمــجــمــوعــة مــن الخــصــائــص الــتــي تــجــعــلــنــا الخــيــار الأمــثــل لــشــركــائــنــا وعــمــلائــنــا
+                لأننا نجمع بين خبرة تقنية وسلوك تجاري يهدف لتعظيم قيمة مشروعك الرقمي — من التصميم إلى التسليم والدعم المستمر.
               </p>
 
               <div className="space-y-6">
@@ -185,9 +185,9 @@ export default function AboutPage() {
                     <Lightbulb className="h-5 w-5 text-[#E86302]" />
                   </div>
                   <div>
-                    <h3 className="font-bold text-lg mb-2 text-foreground">رؤيــة إبــداعــيــة فــريــدة</h3>
+                    <h3 className="font-bold text-lg mb-2 text-foreground">رؤيــة تقنية واستراتيجية</h3>
                     <p className="text-muted-foreground">
-                      نــمــتــلــك رؤيــة إبــداعــيــة مــتــجــددة تــمــكــنــنــا مــن تــقــديــم حــلــول غــيــر تــقــلــيــديــة تــمــيــز عــمــلائــنــا عــن مــنــافــســيــهــم
+                      نقدم حلولاً تستند إلى فهم عميق للأهداف التجارية لضمان أن تكون التكنولوجيا محركاً للنمو وليس مجرد أداة.
                     </p>
                   </div>
                 </div>
@@ -199,7 +199,7 @@ export default function AboutPage() {
                   <div>
                     <h3 className="font-bold text-lg mb-2 text-foreground">نــتــائــج مــلــمــوســة</h3>
                     <p className="text-muted-foreground">
-                      نــركــز عــلــى تــحــقــيــق نــتــائــج مــلــمــوســة وقــابــلــة لــلــقــيــاس تــســاهــم فــي نــمــو أعــمــال عــمــلائــنــا وزيــادة عــائــد اســتــثــمــارهــم
+                      نركز على مؤشرات الأداء الفعلية: سرعة الموقع، ترتيب البحث، ومعدل التحويل، ونقدّم تقارير دورية واضحة.
                     </p>
                   </div>
                 </div>
@@ -209,9 +209,9 @@ export default function AboutPage() {
                     <CheckCircle className="h-5 w-5 text-[#fabc05]" />
                   </div>
                   <div>
-                    <h3 className="font-bold text-lg mb-2 text-foreground">خــبــرة واســعــة</h3>
+                    <h3 className="font-bold text-lg mb-2 text-foreground">دعم فني وتقني مستمر</h3>
                     <p className="text-muted-foreground">
-                      نــمــتــلــك خــبــرة تــمــتــد لأكــثــر مــن 10 ســنــوات فــي مــجــال التـــسويق الــرقــــمي، عــمــلــنــا خــلالــهــا مــع مــئــات العــلامــات التــجــاريــة المــحــلــيــة والعــالــمــيــة
+                      نقدم دعمًا سريع الاستجابة على مدار تنفيذ المشروع وبعد التسليم لضمان استقرار التشغيل وسرعة حل أي مشكلة.
                     </p>
                   </div>
                 </div>
@@ -236,6 +236,86 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Services Section */}
+      <section className="py-16 bg-muted/20">
+        <div className="container px-4 mx-auto">
+          <div className="text-center mb-10">
+            <h2 className="text-3xl font-bold mb-4 text-foreground">خــدمــاتــنــا</h2>
+            <p className="text-muted-foreground max-w-3xl mx-auto">
+              حلولنا مصمّمة لتناسب احتياجات المؤسسات، والشركات الصغيرة والمتوسطة، ووكالات التسويق والدعاية، والأعمال الفردية.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="bg-card p-6 rounded-lg shadow-md border border-border hover:border-[#E86302]/50 transition-all text-right">
+              <div className="flex items-center justify-between mb-4">
+                <div className="text-[#E86302]">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12h18" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"></path>
+                    <path d="M3 6h18" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"></path>
+                    <path d="M3 18h18" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"></path>
+                  </svg>
+                </div>
+                <h3 className="text-lg font-bold text-foreground">تصميم وتطوير مواقع وتطبيقات الويب</h3>
+              </div>
+              <p className="text-muted-foreground mb-4">
+                تصميم واجهات مستخدم عصرية، تطوير نظم قوية وقابلة للتوسع، وتحويل أفكارك إلى منتجات رقمية تعمل بكفاءة عبر الأجهزة.
+              </p>
+              <Link href="/services/web-development" className="text-[#E86302] font-medium">اعرف المزيد →</Link>
+            </div>
+
+            <div className="bg-card p-6 rounded-lg shadow-md border border-border hover:border-[#ea4235]/50 transition-all text-right">
+              <div className="flex items-center justify-between mb-4">
+                <div className="text-[#ea4235]">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 10c0 6-9 11-9 11s-9-5-9-11a9 9 0 1118 0z" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"></path>
+                    <circle cx="12" cy="10" r="3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"></circle>
+                  </svg>
+                </div>
+                <h3 className="text-lg font-bold text-foreground">تحسين ظهور محركات البحث (SEO)</h3>
+              </div>
+              <p className="text-muted-foreground mb-4">
+                استراتيجيات محتوى وبنية تقنية لرفع ترتيبك في محركات البحث وزيادة الزيارات العضوية وجودة العملاء المحتملين.
+              </p>
+              <Link href="/services/seo" className="text-[#E86302] font-medium">اعرف المزيد →</Link>
+            </div>
+
+            <div className="bg-card p-6 rounded-lg shadow-md border border-border hover:border-[#fabc05]/50 transition-all text-right">
+              <div className="flex items-center justify-between mb-4">
+                <div className="text-[#fabc05]">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="3" y="3" width="18" height="14" rx="2" stroke="currentColor" strokeWidth="1.5"></rect>
+                    <path d="M7 21h10" stroke="currentColor" strokeWidth="1.5"></path>
+                  </svg>
+                </div>
+                <h3 className="text-lg font-bold text-foreground">حلول الاستضافة والدومينات</h3>
+              </div>
+              <p className="text-muted-foreground mb-4">
+                اختيار خوادم مناسبة، إعداد استضافة آمنة وسريعة، وإدارة الدومينات لتضمن استمرارية التشغيل وحماية بياناتك.
+              </p>
+              <Link href="/services/hosting" className="text-[#E86302] font-medium">اعرف المزيد →</Link>
+            </div>
+
+            <div className="bg-card p-6 rounded-lg shadow-md border border-border hover:border-[#C26510]/50 transition-all text-right">
+              <div className="flex items-center justify-between mb-4">
+                <div className="text-[#C26510]">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 20v-8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"></path>
+                    <path d="M8 12l4-4 4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"></path>
+                    <path d="M21 12v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"></path>
+                  </svg>
+                </div>
+                <h3 className="text-lg font-bold text-foreground">إعادة تطوير المواقع والمتاجر الإلكترونية</h3>
+              </div>
+              <p className="text-muted-foreground mb-4">
+                تحديث الواجهات ورفع الأداء الأمني وتجربة المستخدم لزيادة معدل التحويل وتحسين تجربة العملاء.
+              </p>
+              <Link href="/services/revamp" className="text-[#E86302] font-medium">اعرف المزيد →</Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="py-16 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-[#E86302]/95 via-[#E86302]/90 to-[#E86302]/80">
@@ -248,10 +328,10 @@ export default function AboutPage() {
         <div className="container px-4 mx-auto relative z-10">
           <div className="max-w-3xl mx-auto text-center backdrop-blur-sm p-8 md:p-10 rounded-2xl border border-white/30 bg-white/10 shadow-xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-4 tracking-tight text-white">
-              هــل أنــت جــاهــز لــلــبــدء فــي رحــلــة نــجــاح عــلامــتــك التــجــاريــة؟
+              هــل أنــت جاهــز لــتــحــويــل مشروعــك إلــى تجــربــة رقمــيــة مــؤثــرة؟
             </h2>
             <p className="mb-8 max-w-2xl mx-auto text-base md:text-lg text-white/90">
-              تــواصــل مــعــنــا الــيــوم لــمــنــاقــشــة مــشــروعــك وكــيــف يــمــكــنــنــا مــســاعــدتــك فــي تــحــقــيــق أهــدافــك
+              اطلب استشارة مجانية الآن، واحصل على خطة عمل مخصصة لاحتياجات مؤسستك مع دعم فني وتقني قوي طوال دورة المشروع وبعد التسليم.
             </p>
 
             <Button
@@ -270,4 +350,4 @@ export default function AboutPage() {
       <Footer />
     </div>
   )
-} 
+}
