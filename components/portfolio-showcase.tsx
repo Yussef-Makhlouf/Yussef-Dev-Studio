@@ -12,7 +12,7 @@ import { cn } from "@/lib/utils"
 import { projects, type Project } from "@/data/projects"
 import { categories } from "@/data/categories"
 import { Badge } from "./ui/badge"
-import { 
+import {
   Carousel,
   CarouselContent,
   CarouselItem,
@@ -33,27 +33,27 @@ export function PortfolioShowcase() {
   const [viewMode, setViewMode] = useState<"grid" | "carousel" | "featured">("featured")
   const showcaseRef = useRef<HTMLDivElement>(null)
   const isInView = useInView(showcaseRef, { once: false, margin: "-100px" })
-  
+
   // Filter projects based on category and search query
   useEffect(() => {
     // First filter out any mobile app projects
     let result = projects.filter(project => project.categoryId !== "mobile-apps")
-    
+
     // Apply category filter
     if (selectedCategory !== "all") {
       result = result.filter(project => project.categoryId === selectedCategory)
     }
-    
+
     // Apply search filter
     if (searchQuery.trim()) {
       const query = searchQuery.toLowerCase()
-      result = result.filter(project => 
-        project.title.toLowerCase().includes(query) || 
+      result = result.filter(project =>
+        project.title.toLowerCase().includes(query) ||
         project.description.toLowerCase().includes(query) ||
         project.tags.some(tag => tag.toLowerCase().includes(query))
       )
     }
-    
+
     setFilteredProjects(result)
   }, [selectedCategory, searchQuery])
 
@@ -88,11 +88,11 @@ export function PortfolioShowcase() {
 
   const glowVariants = {
     initial: { opacity: 0.5, scale: 1 },
-    animate: { 
-      opacity: [0.5, 0.7, 0.5], 
+    animate: {
+      opacity: [0.5, 0.7, 0.5],
       scale: [1, 1.05, 1],
-      transition: { 
-        duration: 5, 
+      transition: {
+        duration: 5,
         repeat: Infinity,
         repeatType: "reverse" as const
       }
@@ -116,19 +116,19 @@ export function PortfolioShowcase() {
   }
 
   return (
-    <section 
+    <section
       ref={showcaseRef}
       className="py-20 relative overflow-hidden bg-gradient-to-b from-gray-50 to-white dark:from-gray-900 dark:to-gray-950"
     >
       {/* Background decorative elements */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden">
-        <motion.div 
+        <motion.div
           className="absolute top-20 right-[10%] w-64 h-64 rounded-full bg-blue-600/10 blur-3xl"
           variants={glowVariants}
           initial="initial"
           animate="animate"
         />
-        <motion.div 
+        <motion.div
           className="absolute bottom-40 left-[15%] w-80 h-80 rounded-full bg-purple-600/10 blur-3xl"
           variants={glowVariants}
           initial="initial"
@@ -137,7 +137,7 @@ export function PortfolioShowcase() {
       </div>
 
       <div className="container px-4 mx-auto relative z-10">
-        <motion.div 
+        <motion.div
           className="text-center max-w-3xl mx-auto mb-16"
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
@@ -153,7 +153,7 @@ export function PortfolioShowcase() {
         </motion.div>
 
         {/* Filters and Controls */}
-        <motion.div 
+        <motion.div
           className="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 gap-4"
           variants={containerVariants}
           initial="hidden"
@@ -240,7 +240,7 @@ export function PortfolioShowcase() {
 
         {/* No results message */}
         {filteredProjects.length === 0 && (
-          <motion.div 
+          <motion.div
             className="text-center py-20 bg-gray-50 dark:bg-gray-800/40 rounded-xl"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -282,7 +282,7 @@ export function PortfolioShowcase() {
                       src={project.image}
                       alt={project.title}
                       fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="object-contain transition-transform duration-500 group-hover:scale-105 bg-gray-100 dark:bg-gray-800"
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
@@ -365,7 +365,7 @@ export function PortfolioShowcase() {
                             src={project.image}
                             alt={project.title}
                             fill
-                            className="object-cover transition-transform duration-500 group-hover:scale-105"
+                            className="object-contain transition-transform duration-500 group-hover:scale-105 bg-gray-100 dark:bg-gray-800"
                           />
                           {project.featured && (
                             <div className="absolute top-2 right-2 bg-amber-500 text-white text-xs px-2 py-1 rounded-full">
@@ -435,7 +435,7 @@ export function PortfolioShowcase() {
                             src={project.image}
                             alt={project.title}
                             fill
-                            className="object-cover"
+                            className="object-contain bg-gray-100 dark:bg-gray-800"
                             priority
                           />
                           <div className="absolute top-4 right-4 bg-amber-500 text-white px-3 py-1 rounded-full text-sm font-medium">
@@ -500,7 +500,7 @@ export function PortfolioShowcase() {
                             src={project.image}
                             alt={project.title}
                             fill
-                            className="object-cover transition-transform duration-500 group-hover:scale-105"
+                            className="object-contain transition-transform duration-500 group-hover:scale-105 bg-gray-100 dark:bg-gray-800"
                           />
                           {project.featured && (
                             <div className="absolute top-3 right-3 bg-amber-500 text-white text-xs px-2 py-1 rounded-full">

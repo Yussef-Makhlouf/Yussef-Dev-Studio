@@ -22,13 +22,13 @@ export default function ProjectDetailPage() {
   useEffect(() => {
     // Find the project based on the ID in the URL
     const projectId = typeof params.id === "string" ? parseInt(params.id) : null
-    
+
     if (projectId) {
       const foundProject = projects.find((p) => p.id === projectId)
       setProject(foundProject || null)
       setDetails(projectDetails[projectId] || null)
     }
-    
+
     setLoading(false)
   }, [params.id])
 
@@ -88,7 +88,7 @@ export default function ProjectDetailPage() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
             {/* Main Content */}
             <div className="lg:col-span-2">
-              <motion.div 
+              <motion.div
                 className="relative aspect-video rounded-xl overflow-hidden mb-8"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -98,7 +98,7 @@ export default function ProjectDetailPage() {
                   src={project.image}
                   alt={project.title}
                   fill
-                  className="object-cover"
+                  className="object-contain bg-gray-100 dark:bg-gray-800"
                   priority
                 />
               </motion.div>
@@ -111,11 +111,11 @@ export default function ProjectDetailPage() {
               >
                 <h2>نبذة عن المشروع</h2>
                 <p>{project.description}</p>
-                
+
                 {/* Placeholder content for demo purposes */}
                 <h2>التحديات</h2>
                 <p>
-                  واجهنا في هذا المشروع عدة تحديات تقنية وتصميمية، بما في ذلك الحاجة إلى تطوير واجهة مستخدم سهلة الاستخدام 
+                  واجهنا في هذا المشروع عدة تحديات تقنية وتصميمية، بما في ذلك الحاجة إلى تطوير واجهة مستخدم سهلة الاستخدام
                   مع الحفاظ على الأداء العالي وسرعة التحميل، بالإضافة إلى ضمان توافق الموقع مع جميع الأجهزة والمتصفحات.
                 </p>
 
@@ -175,7 +175,7 @@ export default function ProjectDetailPage() {
                               </div>
                             </div>
                           )}
-                          
+
                           {details.teamSize && (
                             <div className="flex items-start gap-4">
                               <div className="bg-[#186af2]/10 rounded-full p-3">
@@ -195,8 +195,8 @@ export default function ProjectDetailPage() {
                             <h3 className="text-xl font-bold mb-4">التقنيات المستخدمة</h3>
                             <div className="flex flex-wrap gap-3 mb-8">
                               {details.technologies.map((tech, index) => (
-                                <span 
-                                  key={index} 
+                                <span
+                                  key={index}
                                   className="bg-[#186af2]/10 text-[#186af2] px-4 py-2 rounded-full font-medium"
                                 >
                                   {tech}
@@ -233,7 +233,7 @@ export default function ProjectDetailPage() {
                                     <p>{achievement}</p>
                                   </div>
                                   <div className="w-full h-2 bg-gray-100 dark:bg-gray-700 rounded-full mt-2">
-                                    <motion.div 
+                                    <motion.div
                                       className="h-full bg-[#186af2] rounded-full"
                                       initial={{ width: 0 }}
                                       animate={{ width: `${(index + 1) * 25}%` }}
@@ -274,7 +274,7 @@ export default function ProjectDetailPage() {
                                     src={image}
                                     alt={`${project.title} - صورة ${index + 1}`}
                                     fill
-                                    className="object-cover transition-transform hover:scale-105 duration-300"
+                                    className="object-contain transition-transform hover:scale-105 duration-300 bg-gray-100 dark:bg-gray-800"
                                   />
                                 </div>
                               ))}
@@ -287,9 +287,9 @@ export default function ProjectDetailPage() {
                 </AnimatePresence>
 
                 <div className="mt-10">
-                  <Link 
-                    href={project.link} 
-                    target="_blank" 
+                  <Link
+                    href={project.link}
+                    target="_blank"
                     className="inline-flex items-center gap-2 text-[#186af2] hover:underline font-medium"
                   >
                     زيارة المشروع
@@ -308,7 +308,7 @@ export default function ProjectDetailPage() {
             >
               <div className="bg-gray-50 dark:bg-gray-800 rounded-xl p-6 sticky top-24">
                 <h3 className="text-xl font-bold mb-6 pb-4 border-b dark:border-gray-700">تفاصيل المشروع</h3>
-                
+
                 <div className="space-y-4">
                   {project.client && (
                     <div className="flex items-start gap-3">
@@ -333,7 +333,7 @@ export default function ProjectDetailPage() {
                       </div>
                     </div>
                   )}
-                  
+
                   <div className="flex items-start gap-3">
                     <div className="bg-[#186af2]/10 rounded-full p-2 mt-1">
                       <Tag className="h-5 w-5 text-[#186af2]" />
@@ -342,8 +342,8 @@ export default function ProjectDetailPage() {
                       <h4 className="font-medium text-gray-700 dark:text-gray-300">الوسوم</h4>
                       <div className="flex flex-wrap gap-2 mt-2">
                         {project.tags.map((tag, index) => (
-                          <span 
-                            key={index} 
+                          <span
+                            key={index}
                             className="bg-white dark:bg-gray-700 text-sm px-3 py-1 rounded-full shadow-sm"
                           >
                             {tag}
@@ -361,8 +361,8 @@ export default function ProjectDetailPage() {
                       .filter(p => p.id !== project.id && p.categoryId === project.categoryId)
                       .slice(0, 3)
                       .map(relatedProject => (
-                        <Link 
-                          href={`/portfolio/${relatedProject.id}`} 
+                        <Link
+                          href={`/portfolio/${relatedProject.id}`}
                           key={relatedProject.id}
                           className="flex items-center gap-3 group"
                         >

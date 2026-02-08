@@ -177,5 +177,18 @@ export const projects: Project[] = [
     tags: ["إنتاج الفيديو", "المطاعم", "التسويق بالمحتوى"],
     client: "سلسلة مطاعم البيت",
     completionDate: "2024-05-01",
+  },
+  {
+    id: 16,
+    title: "منصة تأسيس البناء العقارية",
+    category: "تطوير الويب",
+    categoryId: "web-development",
+    image: "/tasis/profile.jpg",
+    description: "منصة عقارية متكاملة توفر وحدات سكنية جاهزة ومستدامة بما يتماشى مع رؤية 2030، مع لوحة تحكم احترافية ونظام صلاحيات متقدم.",
+    link: "https://www.tasisalbina.com/ar",
+    tags: ["Next.js", "Node.js", "لوحة التحكم", "نظام الصلاحيات", "العقارات"],
+    featured: true,
+    client: "تأسيس البناء",
+    completionDate: "2024-11-15",
   }
-] 
+]
